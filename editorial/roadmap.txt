@@ -1,0 +1,370 @@
+[AI Act e governance|EUR-Lex, Commissione europea, autorità nazionali]
+AI Act: pubblicare contenuti generati è legale?|ai-act
+Testi di interesse pubblico e obblighi di disclosure|public-interest
+Sanzioni AI Act: massimali, criteri e competenze|ai-fines
+Deepfake e obblighi di trasparenza|deepfakes
+Chatbot: quando dichiarare l'interazione con IA|chatbots
+Fornitore, deployer e distributore: differenze giuridiche|ai-roles
+Marcatura degli output sintetici e obblighi dei fornitori|output-marking
+Alfabetizzazione AI e formazione del personale|ai-literacy
+Codice di buone pratiche europeo sulla trasparenza|transparency-code
+Eccezioni alla disclosure per contenuti artistici e satirici|artistic-disclosure
+Traduzione e assistenza editoriale: ambito dell'articolo 50|editing-translation
+Sistemi AI ad alto rischio e cronologia applicativa|high-risk
+Manipolazione e sfruttamento delle vulnerabilità|manipulative-ai
+Riconoscimento delle emozioni e categorizzazione biometrica|emotion-biometrics
+Documentazione e registri dei sistemi AI|ai-documentation
+Obblighi dei fornitori di modelli general purpose|gpai-obligations
+Modifica sostanziale dei sistemi e responsabilità del fornitore|substantial-modification
+Autorità di vigilanza e procedure di reclamo|ai-complaints
+AI Act in Italia: autorità e disciplina nazionale|italy-ai-law
+AI Act: evoluzione legislativa e disposizioni transitorie|ai-timeline
+[Consumatori, pubblicità e recensioni|Direttiva 2005/29/CE, AGCM, CPC, autorità nazionali]
+Recensioni, testimonianze e clienti inventati con IA|fake-reviews
+Schede prodotto generate con IA e dati falsi|product-copy
+Recensioni verificate: quali controlli sono ragionevoli|verified-reviews
+Sintesi automatica delle recensioni reali|review-summaries
+Valutazioni aggregate inventate e stelle false|fake-ratings
+Testimonial virtuali e influencer sintetici|virtual-testimonials
+Foto prima e dopo generate per vendere prodotti|before-after
+Finti casi di successo e portfolio aziendali|fake-portfolio
+Falsi premi, certificazioni e accreditamenti|fake-certifications
+Prezzi, sconti e storico dei prezzi generati automaticamente|price-history
+Falsa scarsità e urgenza nei banner commerciali|fake-scarcity
+Descrizioni ambientali e greenwashing generato|greenwashing
+Claim di sostenibilità e marchi ambientali|sustainability-labels
+Pubblicità comparativa e dati concorrenti inventati|comparative-advertising
+Falsi risultati di test e comparazioni|fake-tests
+Chatbot di vendita: promesse e condizioni non autorizzate|sales-chatbot
+Condizioni di vendita e diritto di recesso scritti da IA|withdrawal-terms
+Rimborsi e rimedi dei consumatori danneggiati|consumer-remedies
+Responsabilità di agenzie, sviluppatori e committenti|agency-responsibility
+Archivio provvedimenti AGCM e autorità europee sulle recensioni|review-enforcement
+[Sicurezza dei prodotti e contenuti sensibili|GPSR, Safety Gate, EFSA, EMA, normative settoriali]
+Avvertenze di sicurezza e istruzioni generate dall'IA|product-safety
+Alimenti e integratori: allergeni e proprietà salutistiche inventati|food-claims
+Mangimi e alimenti per animali: proprietà terapeutiche inventate|feed-claims
+Cosmetici e dichiarazioni di efficacia|cosmetic-claims
+Farmaci: indicazioni e controindicazioni inventate|medicine-claims
+Dispositivi medici e claim non autorizzati|medical-device-claims
+Medicinali veterinari e pubblicità online|veterinary-medicines
+Ricambi auto: compatibilità e codici OEM errati|auto-parts-compatibility
+Dispositivi elettrici: tensione, potenza e isolamento|electrical-specifications
+Batterie e caricabatterie: compatibilità e sicurezza|battery-compatibility
+Giocattoli: limiti di età e avvertenze|toy-warnings
+Dispositivi di protezione individuale e certificazioni|ppe-certifications
+Prodotti chimici: pittogrammi e informazioni CLP|chemical-hazards
+Prodotti biocidi e dichiarazioni di efficacia|biocidal-claims
+Istruzioni di montaggio e portata strutturale|assembly-instructions
+Immagini prodotto che mostrano accessori non inclusi|product-image-accessories
+Traduzione delle avvertenze di sicurezza|warning-translation
+Richiami di prodotto e aggiornamento delle offerte|product-recalls
+Responsabilità per prodotti difettosi e software|defective-software
+Schede prodotto: controllo per variante e revisione del catalogo|variant-verification
+[Autenticità, verifica e provenienza|NIST, C2PA, standard tecnici, ricerca peer-reviewed]
+Rilevatori di testi IA: falsi positivi e limiti|detectors
+Metadati EXIF: cosa possono e non possono dimostrare|exif-metadata
+C2PA e Content Credentials|c2pa-credentials
+Firme crittografiche, certificati e catene di fiducia|digital-signatures
+Watermark visibili e invisibili|watermarks
+Rilevamento di immagini sintetiche|synthetic-image-detection
+Verifica inversa delle immagini|reverse-image-search
+Verifica di video manipolati|video-verification
+Audio sintetico e clonazione vocale|synthetic-audio-verification
+Provenienza e attendibilità: differenza|provenance-vs-truth
+Marcature rimosse da piattaforme e conversioni|metadata-loss
+Artefatti visivi: perché non bastano|visual-artifacts
+Rilevatori multilingue e discriminazione linguistica|multilingual-detectors
+Misurare accuratezza, precisione e richiamo|detector-metrics
+Conservazione dei risultati di verifica e versioni dei tool|verification-records
+Ricerca delle fonti di un'affermazione|claim-sources
+Citazioni inventate: riconoscere fonti inesistenti|fabricated-citations
+Verificare date e contesto di immagini virali|viral-image-context
+Contraddittorio e rettifica delle verifiche|verification-corrections
+Protocollo pubblico di verifica di IAWeb|iaweb-verification-protocol
+[SEO, piattaforme e monetizzazione|Google Search Central, Merchant Center, Microsoft, policy piattaforme]
+Google penalizza i contenuti generati con IA?|google-ai
+Scaled content abuse e pubblicazione massiva|scaled-content
+Google Merchant Center: informazioni prodotto e IA|merchant-center
+Differenza tra penalizzazione algoritmica e azione manuale|manual-actions
+Site reputation abuse e sezioni editoriali esternalizzate|site-reputation
+Doorway pages generate per città e servizi|doorway-pages
+Pagine duplicate e parafrasi automatiche|duplicate-paraphrase
+Traduzioni automatiche e valore per il mercato locale|localized-value
+Hreflang e architettura internazionale|hreflang
+Contenuti YMYL e affidabilità delle fonti|ymyl
+E-E-A-T: significato e limiti|eeat
+Dati strutturati con recensioni o valutazioni false|structured-reviews
+Dati strutturati prodotto: prezzi e disponibilità|structured-product
+Immagini sintetiche nel feed Merchant Center|merchant-images
+Google Ads e rappresentazione ingannevole|ads-misrepresentation
+Sospensione di un account pubblicitario e rimedi|ads-suspension
+AdSense e contenuti di basso valore|adsense-quality
+Programmi di affiliazione e contenuti generati|affiliate-content
+Fact-checking delle risposte AI dei motori di ricerca|ai-search-factcheck
+Misurare qualità e utilità senza gonfiare il numero di URL|quality-metrics
+[Privacy, dati personali e proprietà intellettuale|GDPR, EDPB, EUIPO, autorità privacy, EUR-Lex]
+Dati personali nei prompt e GDPR|privacy-prompts
+Diritto d'autore: titolarità e opere generate|copyright
+Base giuridica del trattamento nei sistemi AI|privacy-legal-basis
+Dati sanitari e altre categorie particolari|special-category-data
+Dati di minori nelle applicazioni e nei contenuti generati|children-data
+Trasferimenti internazionali e fornitori AI|international-transfers
+Contratti con responsabili del trattamento|processor-contracts
+Conservazione e cancellazione dei prompt|prompt-retention
+Diritti degli interessati e contenuti inesatti|data-subject-rights
+DPIA e valutazione dei rischi privacy|dpia-ai
+Notifica di violazioni di dati e AI|ai-data-breach
+Cookie, tracciamento e banner generati|cookies-tracking
+Informative privacy: perché i modelli non bastano|privacy-notices
+Dati personali inventati e diffamazione|fabricated-personal-data
+Immagini di persone e diritto all'immagine|image-rights
+Clonazione della voce e consenso|voice-consent
+Riproduzione di marchi e personaggi protetti|trademarks-characters
+Licenze di codice e dipendenze generate|code-licensing
+Diritti sulle fotografie e dataset|photo-datasets
+Segreti commerciali e documenti aziendali nei prompt|trade-secret-prompts
+[Sviluppo web, cybersecurity e accessibilità|OWASP, ENISA, GDPR, CRA, W3C, EAA]
+Siti sviluppati interamente con IA: sicurezza e responsabilità|website-security
+Codice generato e vulnerabilità applicative|generated-vulnerabilities
+Autenticazione e gestione sessioni|authentication-sessions
+Autorizzazioni e accesso a dati di altri utenti|access-control
+Protezione da injection e convalida input|input-validation
+Gestione dei segreti e credenziali pubblicate|secrets-management
+Dipendenze inesistenti e supply-chain risk|dependency-risk
+Aggiornamenti e componenti fuori supporto|unsupported-components
+Sicurezza dei sistemi di pagamento|payment-security
+Webhook, firme e convalida delle richieste|webhook-validation
+Backup, ripristino e continuità operativa|backup-recovery
+Log e rilevamento anomalie|logging-monitoring
+Rischi dei chatbot integrati e prompt injection|prompt-injection
+Sicurezza dei servizi di analisi URL e SSRF|ssrf-analysis
+Cyber Resilience Act: applicabilità ai prodotti digitali|cyber-resilience-act
+NIS2: applicabilità e responsabilità organizzative|nis2-scope
+Accessibilità WCAG e test delle interfacce|wcag-testing
+European Accessibility Act ed e-commerce|ecommerce-accessibility
+Formulari accessibili e messaggi di errore|accessible-forms
+Contratti di manutenzione e proprietà del codice|maintenance-contracts
+[Disinformazione, informazione pubblica e società|Commissione europea, DSA, EDMO, autorità media]
+Notizie inventate e fonti giornalistiche inesistenti|fabricated-news
+Falsi comunicati stampa e imitazione delle autorità|fake-press-releases
+Finti siti governativi e impersonificazione|fake-government-sites
+Disinformazione sanitaria e diagnosi generate|health-disinformation
+Consigli finanziari generati senza competenza|ai-investment-advice
+Deepfake politici e informazione elettorale|political-deepfakes
+Pubblicità politica e trasparenza|political-ad-transparency
+Falsi documenti ufficiali e certificati|fake-official-documents
+Finti annunci di lavoro e identità aziendali|fake-job-offers
+Truffe con voce e immagine sintetiche|synthetic-voice-fraud
+Falsi appelli di raccolta fondi|fake-fundraising
+Manipolazione della reputazione personale|reputation-manipulation
+Contenuti intimi sintetici non consensuali: tutela e segnalazione|nonconsensual-synthetic-intimacy
+Tutela dei minori e immagini sintetiche abusive|synthetic-child-safety
+Discriminazione nei contenuti e rappresentazioni stereotipate|ai-discrimination
+Raccomandazioni automatizzate e vulnerabilità|recommender-vulnerability
+DSA: obblighi e limiti per piattaforme e intermediari|dsa-platform-scope
+Segnalazione di contenuti illegali alle piattaforme|dsa-illegal-content-notice
+Rettifiche, diritto di replica e conservazione delle prove|public-corrections-reply
+Educazione ai media e verifica delle fonti per cittadini|media-literacy
+[Applicazione nazionale e casi documentati|Normattiva, AGCM, Garante, DGCCRF, BfJ, BOE, autorità UE]
+Italia: Codice del consumo e sanzioni ordinarie|italy-consumer-fines
+Italia: sanzioni transfrontaliere e cooperazione CPC|italy-cross-border-fines
+Italia: pratiche pericolose per salute e sicurezza|italy-health-danger
+Italia: responsabilità civile per contenuti inesatti|italy-civil-liability
+Italia: diffamazione online e rimedi|italy-online-defamation
+Italia: tutela privacy e segnalazioni al Garante|italy-garante-complaints
+Italia: disciplina nazionale dell'intelligenza artificiale|italy-ai-criminal-law
+Germania: UWG e recensioni ingannevoli|de-fake-reviews
+Germania: pubblicità e affermazioni sulla salute|de-health-advertising
+Germania: informazioni obbligatorie e Impressum|de-impressum
+Francia: pratiche commerciali ingannevoli|fr-misleading-practices
+Francia: influencer e contenuti sintetici|fr-virtual-influencers
+Francia: DGCCRF e strumenti di segnalazione|fr-signalconso
+Spagna: concorrenza sleale e tutela dei consumatori|es-unfair-competition
+Spagna: pubblicità digitale e recensioni false|es-fake-reviews
+Spagna: autorità privacy e supervisione AI|es-supervisory-authorities
+Irlanda: protezione dei consumatori e recensioni|ie-consumer-reviews
+Regno Unito: regime separato per recensioni false|uk-fake-reviews
+Stati Uniti: FTC e regola sulle recensioni false|us-ftc-fake-reviews
+Raccolta europea dei casi: procedimenti, decisioni e ricorsi|enforcement-case-method
+[Procedure aziendali, ricerca e strumenti IAWeb|Norme applicabili, NIST, OWASP, Designers Italia, W3C]
+Audit dei contenuti generati di un sito|content-audit
+Registro dei contenuti e provenienza documentale|content-provenance-register
+Workflow di approvazione umana per cataloghi|catalog-approval
+Checklist prima di pubblicare un articolo|article-preflight
+Checklist prima di pubblicare una scheda prodotto|product-preflight
+Revisione specialistica di contenuti sulla salute|health-specialist-review
+Revisione legale di comunicazioni commerciali|commercial-legal-review
+Verifica delle traduzioni e glossario giuridico|legal-translation-qa
+Registro delle fonti e monitoraggio delle versioni normative|legal-source-monitoring
+Valutazione delle clausole nei servizi AI|ai-service-contracts
+Politica aziendale di utilizzo dell'IA|corporate-ai-policy
+Formazione del personale e verifica delle competenze|staff-ai-training
+Procedura interna di ritiro e rettifica dei contenuti|content-withdrawal
+Analisi DNS, RDAP e hosting: cosa dimostrano davvero|dns-rdap-hosting
+Analisi dei certificati TLS e limiti di attribuzione|tls-certificate-analysis
+Analisi tecnica non invasiva di una pagina web|noninvasive-page-analysis
+Verifica dell'identità del gestore di un sito|website-operator-verification
+Matrice di rischio per contenuti e funzionalità web|web-risk-matrix
+Come segnalare un problema: prove e canali appropriati|reporting-evidence-channels
+Metodologia per rapporti di verifica indipendenti|independent-verification-report
+[Lavoro, istruzione e valutazioni automatizzate|AI Act, GDPR, autorità del lavoro, UNESCO]
+Selezione dei CV e graduatorie di candidati: finalità, profilazione e discriminazione|ai-cv-screening
+Monitoraggio delle prestazioni lavorative con IA e controllo dei dipendenti|ai-worker-monitoring
+Colloqui video: valutazione automatizzata di linguaggio, voce e comportamento|ai-interview-assessment
+Assegnazione algoritmica di turni e mansioni sulla base di caratteristiche personali|ai-job-allocation
+Contestare una decisione algoritmica del datore di lavoro|ai-workplace-complaints
+Conservazione dei CV, dati inferiti e riutilizzo per addestramento|ai-recruitment-data
+Ammissione a corsi e università tramite punteggi automatizzati|ai-training-admission
+Valutazione scolastica automatizzata e revisione dei risultati|ai-grading
+Sorveglianza automatizzata negli esami e falsi sospetti|ai-exam-proctoring
+Rilevatori di testi IA nelle scuole: prove e procedure disciplinari|ai-student-detectors
+Tutor digitali per minori: errori pedagogici e salvaguardie|ai-tutoring-minors
+Materiale didattico generato: attribuzioni e licenze delle opere|ai-training-material
+Adattamento automatico del materiale per studenti con disabilità|ai-accessible-learning
+Verifica di attestati, titoli di studio e certificazioni professionali|ai-credential-verification
+Acquisto di software IA per istituti scolastici e università|ai-training-procurement
+[Sanità e servizi professionali|MDR, GDPR, AI Act, WHO, norme professionali]
+Chatbot di triage e classificazione di urgenza sanitaria|ai-symptom-triage
+Software sanitario generativo: destinazione d'uso e qualificazione come dispositivo|ai-medical-software-purpose
+Riassunti automatici di cartelle cliniche e omissioni critiche|ai-medical-record-summaries
+Letteratura clinica: studi, dosaggi e riferimenti bibliografici inventati|ai-medical-references
+Ricerca giurisprudenziale con IA e sentenze inesistenti|ai-legal-research
+Contratti personalizzati generati: clausole incompatibili e giurisdizione|ai-legal-documents
+Servizi legali automatizzati: promesse di equivalenza al professionista|ai-legal-service-claims
+Contabilità assistita da IA: classificazioni e quadrature|ai-accounting
+Calcoli fiscali generati: aliquote, scadenze e territorio|ai-tax-guidance
+Relazioni tecniche e perizie generate: dati e responsabilità di firma|ai-technical-reports
+Calcoli ingegneristici e dimensionamenti suggeriti dall'IA|ai-engineering-dimensions
+Capitolati edilizi generati e requisiti progettuali locali|ai-architecture-specs
+Segreto professionale e strumenti generativi esterni|ai-professional-confidentiality
+Copertura assicurativa professionale e uso di sistemi generativi|ai-professional-insurance
+Passaggio da suggerimento automatico a parere professionale firmato|ai-professional-handover
+[Finanza, assicurazioni e decisioni economiche|AI Act, GDPR, DORA, MiFID II, IDD, CCD2, autorità finanziarie]
+Merito creditizio automatizzato e diritto alla revisione|ai-creditworthiness
+Distribuzione assicurativa assistita e coerenza con le esigenze del cliente|ai-insurance-needs
+Tariffe e valutazione del rischio nelle assicurazioni vita e salute|ai-insurance-pricing
+DORA: dipendenze da fornitori di IA nei servizi finanziari|ai-dora-vendors
+Prospetti di credito generati: TAEG, commissioni e condizioni|ai-loan-disclosures
+Raccomandazioni di investimento automatizzate e valutazione di adeguatezza|ai-mifid-suitability
+Backtest sintetici e performance storiche inventate|ai-financial-backtests
+Comunicazioni finanziarie: indicatori contabili e dati di mercato verificabili|ai-financial-disclosures
+Notizie finanziarie generate e rischio di affidarsi a quotazioni obsolete|ai-financial-news-sources
+Supporto IA all'antiriciclaggio e qualità delle segnalazioni|ai-aml-assistance
+Punteggi antifrode: blocco di transazioni e rimedi|ai-fraud-scoring
+Gestione automatizzata dei reclami finanziari|ai-financial-complaints
+Validazione dei modelli finanziari e rischio di deriva|ai-finance-model-risk
+Controlli sui sistemi di trading automatizzato assistiti da IA|ai-automated-trading-controls
+Offerte finanziarie personalizzate: trasparenza delle fonti e parametri|ai-financial-personalization
+[PA, giustizia, appalti e servizi essenziali|AI Act, GDPR, appalti UE, direttiva accessibilità web, fonti nazionali]
+Capitolati di gara per servizi IA: requisiti verificabili e proporzionati|ai-public-procurement
+Decisioni automatizzate sull'accesso a prestazioni pubbliche essenziali|ai-public-benefits
+Assistenza algoritmica all'interpretazione e applicazione del diritto|ai-judicial-assistance
+Valutazione di impatto sui diritti fondamentali per sistemi ad alto rischio|ai-public-fria
+Documenti amministrativi generati: protocollazione e tracciabilità|ai-public-records
+Chatbot di enti pubblici: risposte sbagliate e canali alternativi|ai-public-chatbot
+Trasparenza delle decisioni amministrative assistite da algoritmi|ai-public-transparency
+Traduzioni automatiche di avvisi amministrativi e effetti sui destinatari|ai-public-translation
+Accessibilità dei portali pubblici con contenuti generati dinamicamente|ai-public-accessibility
+Dati aperti e dataset sintetici: licenze e limiti di riutilizzo|ai-public-open-data
+Informazioni di protezione civile generate e validazione degli avvisi|ai-public-civil-protection
+IA nelle procedure migratorie: finalità, rischi e garanzie|ai-public-migration
+Componenti di sicurezza IA nelle infrastrutture critiche|ai-public-critical-infra
+Accesso agli atti e documentazione dei sistemi decisionali|ai-public-record-requests
+Portabilità e piano di uscita nei contratti pubblici per servizi IA|ai-public-vendor-exit
+[Agenti IA e automazione operativa|OWASP, NIST, GDPR, AI Act]
+Permessi minimi e separazione delle identità degli agenti IA|agent-permissions
+Conferma umana prima delle azioni esterne irreversibili|agent-approval-gates
+Elenco delle azioni consentite e validazione degli argomenti degli strumenti|agent-tool-allowlists
+Output degli strumenti come dati non attendibili: sicurezza della catena di agenti|agent-untrusted-output
+Idempotenza e prevenzione di ordini o rimborsi duplicati|agent-transaction-idempotency
+Limiti di spesa e quote per agenti autonomi|agent-budget-limits
+Invio autonomo di email: consenso, anteprima e prevenzione degli errori|agent-email-send
+Azioni autonome su calendari e conflitti di disponibilità|agent-calendar-actions
+Modifiche autonome ai database: transazioni e rollback|agent-database-writes
+Isolamento dei tenant nei servizi con agenti autonomi|agent-multi-tenant
+Interruzione di emergenza e revoca delle sessioni degli agenti|agent-human-override
+Tracce di esecuzione e ricostruzione delle decisioni di un agente|agent-traceability
+Browser degli agenti: isolamento di sessioni e credenziali|agent-browser-isolation
+Integrità della memoria persistente e correzione di informazioni avvelenate|agent-memory-poisoning
+Catene di delega fra agenti: propagazione controllata dei privilegi|agent-delegation
+[Ingegneria, governance tecnica e sicurezza avanzata|OWASP, NIST, ENISA, CRA, W3C]
+Distinta base software e tracciabilità dei componenti generati|ai-sbom
+Build riproducibili e verifica degli artefatti di rilascio|ai-build-reproducibility
+Controlli CI/CD per codice generato e dipendenze|ai-ci-gates
+Revisione del codice assistita: metriche utili oltre il numero di righe|ai-code-review-metrics
+Test generati dall'IA e rischio di oracoli di test errati|ai-test-oracles
+Migrazioni di database generate: test di integrità e rollback|ai-migration-tests
+Concorrenza, race condition e consistenza degli ordini|ai-data-race
+Content Security Policy e script esterni generati|ai-csp
+Gestione sicura dei caricamenti di file e contenuti attivi|ai-file-uploads
+Contratti API e validazione delle risposte dei modelli|ai-api-contracts
+Versioni dei modelli: pinning, regressioni e aggiornamenti|ai-model-version-pin
+Isolamento dei documenti riservati in sistemi RAG|ai-llm-data-isolation
+Sanitizzazione degli output IA prima di renderli in HTML|ai-output-sanitization
+Dismissione di un servizio IA: dati, chiavi e dipendenze|ai-decommissioning
+Ricezione e gestione responsabile delle segnalazioni di vulnerabilità|ai-vulnerability-disclosure
+[E-commerce e settori specializzati|EUR-Lex, Safety Gate, ECHA, autorità di settore]
+Marketplace: identità dei venditori e dati di tracciabilità|ai-marketplace-seller-data
+Paese di origine e composizione dei prodotti dichiarati dall'IA|ai-product-origin
+Abbigliamento: fibre tessili e composizioni dichiarate|ai-textile-fibre-labels
+Etichette energetiche ed efficienza inventata|ai-energy-labels
+Prodotti da costruzione e dichiarazioni di prestazione|ai-construction-products
+Gradi IP e impermeabilità: interpretazione di prove e limiti|ai-water-resistance-claims
+Bundle e multipack: errori di quantità, unità e prezzo unitario|ai-product-bundles
+Abbonamenti e rinnovi automatici nelle offerte generate|ai-subscription-offers
+Prezzi personalizzati tramite decisioni automatizzate|ai-personalized-pricing
+Interfacce di acquisto manipolative generate da IA|ai-dark-pattern-checkout
+Alloggi e servizi turistici: foto e servizi inesistenti|ai-travel-listings
+Annunci immobiliari: planimetrie, superfici e immagini sintetiche|ai-real-estate-listings
+Integratori: unità di misura e dosi di etichetta|ai-food-supplement-dosage
+Mangimi: tabelle nutrizionali, razioni e unità di misura|ai-pet-nutrition-tables
+Schede prodotto derivate da più fornitori: precedenza delle fonti|ai-product-data-lineage
+[Indagini digitali e tracciabilità|IETF, ICANN, NIST, C2PA, standard archivistici]
+Reindirizzamenti HTTP: distinguere URL finale, proprietà e contenuto|web-http-redirects
+CDN e reverse proxy: perché l'IP non identifica l'autore di un sito|web-cdn-attribution
+Certificate Transparency: storia dei certificati e limiti|web-certificate-history
+Cronologia dei domini e limiti delle fonti storiche|web-domain-history
+Archivi web: data di cattura e data effettiva di pubblicazione|web-archive-dates
+Acquisizione WARC delle pagine: cosa conservare|web-capture-warc
+Differenza fra HTML originario e pagina renderizzata da JavaScript|web-rendered-capture
+Hash esatti e percettivi per confrontare versioni di immagini|web-media-hashes
+OCR di documenti: controllare errori e qualità dell'acquisizione|web-ocr-verification
+Fotogrammi chiave e contesto temporale di un video|web-video-keyframes
+Timestamp, fusi orari e normalizzazione cronologica delle prove|web-evidence-timezones
+Omonimie di aziende e persone nelle ricerche documentali|web-entity-disambiguation
+Analisi linguistica: distinguere traduzione e attribuzione di autore|web-language-forensics
+Fonti apparentemente indipendenti che ripetono lo stesso comunicato|web-source-independence
+Oscuramento dei dati personali nelle prove digitali|web-evidence-redaction
+[Media, piattaforme e diritti digitali|DSA, AVMSD, GDPR, copyright UE, fonti delle piattaforme]
+Archivi pubblicitari: limiti e verifica della provenienza degli annunci|ai-ad-library
+Articoli sponsorizzati generati e riconoscibilità della pubblicità|ai-sponsored-articles
+Trasparenza dei parametri di classificazione delle piattaforme|ai-platform-ranking
+Motivazione della rimozione di contenuti e procedure di ricorso|ai-platform-reasons
+Flusso redazionale per bozze giornalistiche assistite|ai-newsroom-workflow
+Titoli automatici che alterano il senso di una fonte|ai-news-headlines
+Traduzione di dichiarazioni e citazioni giornalistiche|ai-news-translation
+Doppiaggio sintetico: consenso, attribuzione e fedeltà della traduzione|ai-synthetic-dubbing
+Licenze editoriali e commerciali delle immagini utilizzate con IA|ai-image-editorial-commercial
+Voci sintetiche per accessibilità: qualità e trasparenza|ai-tts-accessibility
+Text and data mining e riserva dei diritti per addestramento|ai-text-data-mining
+Controlli di accesso per crawler e riserve di utilizzo dei contenuti|ai-website-bot-access
+Citazioni da motori generativi e corretta attribuzione delle fonti|ai-retrieval-citations
+Ripubblicazione automatica su più piattaforme e propagazione delle rettifiche|ai-content-distribution
+Pubblicità profilata rivolta ai minori e limiti delle piattaforme|ai-recommendation-ads-minors
+[Standard, audit, misurazione e ricerca|NIST AI RMF, ISO, Commissione europea, ricerca scientifica]
+Inventario dei sistemi IA: modello, finalità, titolare e responsabilità|ai-inventory-schema
+Accettazione del rischio residuo e criteri di escalation|ai-risk-acceptance
+Dataset di valutazione: contaminazione, licenze e rappresentatività|ai-eval-datasets
+Baseline umana e confronto controllato di prestazioni|ai-eval-baselines
+Intervalli di confidenza e dimensione del campione nei benchmark|ai-eval-uncertainty
+Definizione di soglie per errori critici prima del rilascio|ai-eval-thresholds
+Monitoraggio della deriva e perdita di accuratezza nel tempo|ai-eval-drift
+Valutazione indipendente della qualità delle cinque lingue|ai-eval-multilingual
+Campionamento stratificato di cataloghi e siti estesi|ai-audit-sampling
+Tassonomia degli incidenti IA e quasi incidenti|ai-incident-taxonomy
+Rapporti di incidente: causalità, cronologia e azioni correttive|ai-incident-reports
+Standard armonizzati, certificazioni volontarie e presunzione di conformità|ai-standard-claims
+Conflitti di interesse e sponsorizzazioni negli studi sui rilevatori|ai-research-conflicts
+Riproducibilità degli studi su origine e qualità dei contenuti|ai-research-reproducibility
+Statistiche dell'osservatorio: denominatori, campioni e limiti di generalizzazione|ai-observatory-statistics

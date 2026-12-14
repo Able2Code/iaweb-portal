@@ -1,0 +1,755 @@
+{
+  "protocol": "IAWEB-AUDIT-001",
+  "version": "1.0",
+  "controls": [
+    {
+      "id": "I01",
+      "area": "identity",
+      "mode": "public",
+      "refs": [
+        "ecommerce-directive",
+        "consumer-rights"
+      ],
+      "translations": {
+        "it": {
+          "title": "Identità del gestore",
+          "criterion": "Verificare denominazione, sede e identificativi obbligatori, se applicabili, confrontandoli con un registro ufficiale. Conservare URL, data e riferimento del registro. Un dominio o IP non identifica da solo il gestore."
+        },
+        "en": {
+          "title": "Operator identity",
+          "criterion": "Check the name, address and required identifiers where applicable against an official register. Record the URL, date and register reference. A domain or IP alone does not establish the operator."
+        },
+        "de": {
+          "title": "Identität des Betreibers",
+          "criterion": "Name, Anschrift und gegebenenfalls erforderliche Kennnummern mit einem amtlichen Register abgleichen. URL, Datum und Registerfundstelle dokumentieren. Domain oder IP allein belegen den Betreiber nicht."
+        },
+        "fr": {
+          "title": "Identité de l’exploitant",
+          "criterion": "Comparer la dénomination, l’adresse et les identifiants obligatoires, le cas échéant, à un registre officiel. Consigner URL, date et référence. Un domaine ou une IP ne suffit pas à identifier l’exploitant."
+        },
+        "es": {
+          "title": "Identidad del titular",
+          "criterion": "Contrastar denominación, domicilio e identificadores exigibles, cuando proceda, con un registro oficial. Registrar URL, fecha y referencia. Un dominio o una IP por sí solos no identifican al titular."
+        }
+      }
+    },
+    {
+      "id": "I02",
+      "area": "identity",
+      "mode": "public",
+      "refs": [
+        "ecommerce-directive",
+        "consumer-rights"
+      ],
+      "translations": {
+        "it": {
+          "title": "Contatti e responsabilità",
+          "criterion": "Controllare che i recapiti pertinenti siano reperibili e coerenti con il soggetto dichiarato. Non inviare messaggi di prova a terzi senza motivo. Distinguere il recapito pubblicato dalla sua effettiva operatività."
+        },
+        "en": {
+          "title": "Contact and accountability",
+          "criterion": "Check that relevant contact details are accessible and consistent with the stated operator. Do not send unnecessary test messages to third parties. Distinguish published contact details from confirmed availability."
+        },
+        "de": {
+          "title": "Kontakt und Verantwortung",
+          "criterion": "Prüfen, ob relevante Kontaktdaten auffindbar sind und zum angegebenen Betreiber passen. Keine unnötigen Testnachrichten an Dritte senden. Veröffentlichte Kontaktdaten von bestätigter Erreichbarkeit unterscheiden."
+        },
+        "fr": {
+          "title": "Contact et responsabilité",
+          "criterion": "Vérifier que les coordonnées pertinentes sont accessibles et cohérentes avec l’exploitant déclaré. Ne pas envoyer de messages de test inutiles à des tiers. Distinguer coordonnées affichées et disponibilité confirmée."
+        },
+        "es": {
+          "title": "Contacto y responsabilidad",
+          "criterion": "Comprobar que los datos de contacto pertinentes son accesibles y coherentes con el titular declarado. No enviar mensajes de prueba innecesarios a terceros. Distinguir datos publicados de disponibilidad confirmada."
+        }
+      }
+    },
+    {
+      "id": "I03",
+      "area": "identity",
+      "mode": "document",
+      "refs": [
+        "ucpd",
+        "ecommerce-directive"
+      ],
+      "translations": {
+        "it": {
+          "title": "Qualifiche, certificati e referenze",
+          "criterion": "Riscontrare le credenziali dichiarate mediante registri, documenti o conferme affidabili, verificando soggetto, perimetro e validità. Un logo, un testimonial o un badge non bastano."
+        },
+        "en": {
+          "title": "Qualifications, certificates and references",
+          "criterion": "Check claimed credentials using registers, documents or reliable confirmation, matching the entity, scope and validity. A logo, testimonial or badge is not enough."
+        },
+        "de": {
+          "title": "Qualifikationen, Zertifikate und Referenzen",
+          "criterion": "Angegebene Nachweise anhand von Registern, Dokumenten oder verlässlichen Bestätigungen prüfen: Inhaber, Geltungsbereich und Gültigkeit. Ein Logo, Testimonial oder Siegel genügt nicht."
+        },
+        "fr": {
+          "title": "Qualifications, certificats et références",
+          "criterion": "Vérifier les titres annoncés au moyen de registres, documents ou confirmations fiables, en contrôlant le titulaire, le périmètre et la validité. Un logo, un témoignage ou un badge ne suffit pas."
+        },
+        "es": {
+          "title": "Cualificaciones, certificados y referencias",
+          "criterion": "Comprobar las credenciales declaradas mediante registros, documentos o confirmaciones fiables, verificando titular, alcance y validez. Un logotipo, testimonio o sello no basta."
+        }
+      }
+    },
+    {
+      "id": "F01",
+      "area": "facts",
+      "mode": "public",
+      "refs": [
+        "google-helpful",
+        "nist-evidence"
+      ],
+      "translations": {
+        "it": {
+          "title": "Fonti primarie e citazioni",
+          "criterion": "Selezionare affermazioni verificabili e aprire le fonti originali. Controllare corrispondenza tra frase, documento, data e giurisdizione; registrare il passaggio pertinente, non soltanto un link."
+        },
+        "en": {
+          "title": "Primary sources and citations",
+          "criterion": "Select verifiable claims and open the original sources. Match each statement to the document, date and jurisdiction; record the relevant passage, not just a link."
+        },
+        "de": {
+          "title": "Primärquellen und Zitate",
+          "criterion": "Überprüfbare Aussagen auswählen und Originalquellen öffnen. Aussage, Dokument, Datum und Rechtsraum abgleichen; die einschlägige Passage statt nur eines Links dokumentieren."
+        },
+        "fr": {
+          "title": "Sources primaires et citations",
+          "criterion": "Sélectionner des affirmations vérifiables et ouvrir les sources originales. Comparer énoncé, document, date et juridiction ; consigner le passage pertinent, pas seulement un lien."
+        },
+        "es": {
+          "title": "Fuentes primarias y citas",
+          "criterion": "Seleccionar afirmaciones verificables y abrir las fuentes originales. Contrastar frase, documento, fecha y jurisdicción; registrar el pasaje pertinente, no solo el enlace."
+        }
+      }
+    },
+    {
+      "id": "F02",
+      "area": "facts",
+      "mode": "document",
+      "refs": [
+        "gpsr",
+        "ucpd",
+        "google-helpful"
+      ],
+      "translations": {
+        "it": {
+          "title": "Affermazioni sensibili",
+          "criterion": "Dare priorità a salute, sicurezza, denaro e istruzioni tecniche. Confrontare quantità, unità, controindicazioni e condizioni con documentazione competente e aggiornata; non indovinare i dati mancanti."
+        },
+        "en": {
+          "title": "High-impact claims",
+          "criterion": "Prioritise health, safety, money and technical instructions. Compare quantities, units, contraindications and conditions with competent current documentation; do not guess missing information."
+        },
+        "de": {
+          "title": "Aussagen mit hohem Schadenspotenzial",
+          "criterion": "Gesundheit, Sicherheit, Geld und technische Anleitungen priorisieren. Mengen, Einheiten, Gegenanzeigen und Bedingungen mit fachkundiger aktueller Dokumentation abgleichen; fehlende Daten nicht erraten."
+        },
+        "fr": {
+          "title": "Affirmations à fort impact",
+          "criterion": "Prioriser santé, sécurité, argent et instructions techniques. Comparer quantités, unités, contre-indications et conditions à une documentation compétente et actuelle ; ne pas deviner les données manquantes."
+        },
+        "es": {
+          "title": "Afirmaciones de alto impacto",
+          "criterion": "Priorizar salud, seguridad, dinero e instrucciones técnicas. Comparar cantidades, unidades, contraindicaciones y condiciones con documentación competente y actual; no adivinar datos ausentes."
+        }
+      }
+    },
+    {
+      "id": "F03",
+      "area": "facts",
+      "mode": "document",
+      "refs": [
+        "nist-evidence",
+        "google-helpful"
+      ],
+      "translations": {
+        "it": {
+          "title": "Aggiornamento e rettifiche",
+          "criterion": "Verificare data effettiva del contenuto, versioni, responsabilità editoriale e procedura di correzione. Una data aggiornata automaticamente non dimostra che la fonte sia stata ricontrollata."
+        },
+        "en": {
+          "title": "Updates and corrections",
+          "criterion": "Verify the actual content date, versions, editorial responsibility and correction process. An automatically refreshed date does not demonstrate that the source has been rechecked."
+        },
+        "de": {
+          "title": "Aktualisierung und Berichtigungen",
+          "criterion": "Tatsächliches Inhaltsdatum, Versionen, redaktionelle Verantwortung und Berichtigungsverfahren prüfen. Ein automatisch erneuertes Datum belegt keine erneute Quellenprüfung."
+        },
+        "fr": {
+          "title": "Mises à jour et rectifications",
+          "criterion": "Vérifier la date réelle du contenu, les versions, la responsabilité éditoriale et la procédure de rectification. Une date actualisée automatiquement ne prouve pas une nouvelle vérification des sources."
+        },
+        "es": {
+          "title": "Actualización y rectificaciones",
+          "criterion": "Verificar fecha real, versiones, responsabilidad editorial y procedimiento de corrección. Una fecha actualizada automáticamente no demuestra una nueva revisión de fuentes."
+        }
+      }
+    },
+    {
+      "id": "P01",
+      "area": "provenance",
+      "mode": "document",
+      "refs": [
+        "ai-act",
+        "google-ai"
+      ],
+      "translations": {
+        "it": {
+          "title": "Trasparenza sull’uso dell’IA",
+          "criterion": "Accertare tipo di contenuto, ruolo, uso effettivo dell’IA ed eventuali obblighi o eccezioni dell’articolo 50. Non presumere l’uso dell’IA dalla sola mancanza di etichette; in caso di dubbio mantenere non verificato."
+        },
+        "en": {
+          "title": "Transparency about AI use",
+          "criterion": "Establish content type, role, actual AI use and applicable Article 50 duties or exceptions. Do not infer AI use solely from a missing label; if uncertain, keep the check unverified."
+        },
+        "de": {
+          "title": "Transparenz über KI-Nutzung",
+          "criterion": "Inhaltstyp, Rolle, tatsächliche KI-Nutzung sowie einschlägige Pflichten oder Ausnahmen nach Artikel 50 feststellen. Aus fehlender Kennzeichnung keine KI-Nutzung ableiten; bei Unsicherheit ungeprüft lassen."
+        },
+        "fr": {
+          "title": "Transparence sur l’usage de l’IA",
+          "criterion": "Établir le type de contenu, le rôle, l’usage réel de l’IA et les obligations ou exceptions de l’article 50. Ne pas déduire un usage de l’IA de la seule absence de mention ; en cas de doute, laisser non vérifié."
+        },
+        "es": {
+          "title": "Transparencia sobre el uso de IA",
+          "criterion": "Establecer tipo de contenido, función, uso real de IA y obligaciones o excepciones del artículo 50. No inferir el uso de IA solo por falta de etiqueta; en caso de duda, dejar sin verificar."
+        }
+      }
+    },
+    {
+      "id": "P02",
+      "area": "provenance",
+      "mode": "document",
+      "refs": [
+        "c2pa-25-credentials",
+        "nist"
+      ],
+      "translations": {
+        "it": {
+          "title": "Provenienza delle immagini",
+          "criterion": "Se disponibili, esaminare originali, licenze, metadati e credenziali C2PA con strumenti appropriati. Separare provenienza dichiarata, integrità e veridicità; l’assenza di metadati non prova l’origine IA."
+        },
+        "en": {
+          "title": "Image provenance",
+          "criterion": "Where available, inspect originals, licences, metadata and C2PA credentials using appropriate tools. Separate claimed provenance, integrity and truth; missing metadata does not prove AI origin."
+        },
+        "de": {
+          "title": "Bildherkunft",
+          "criterion": "Soweit verfügbar Originale, Lizenzen, Metadaten und C2PA-Nachweise mit geeigneten Werkzeugen prüfen. Angegebene Herkunft, Integrität und Wahrheit trennen; fehlende Metadaten beweisen keine KI-Herkunft."
+        },
+        "fr": {
+          "title": "Provenance des images",
+          "criterion": "Examiner, si disponibles, originaux, licences, métadonnées et justificatifs C2PA avec les outils adaptés. Distinguer provenance déclarée, intégrité et véracité ; l’absence de métadonnées ne prouve pas une origine IA."
+        },
+        "es": {
+          "title": "Procedencia de imágenes",
+          "criterion": "Examinar, si están disponibles, originales, licencias, metadatos y credenciales C2PA con herramientas apropiadas. Separar procedencia declarada, integridad y veracidad; la ausencia de metadatos no prueba origen IA."
+        }
+      }
+    },
+    {
+      "id": "P03",
+      "area": "provenance",
+      "mode": "document",
+      "refs": [
+        "nist",
+        "berkeley-protocol"
+      ],
+      "translations": {
+        "it": {
+          "title": "Attribuzione di autori e materiali",
+          "criterion": "Riscontrare autori, fotografie, citazioni e materiali di terzi con fonti indipendenti o documenti di produzione. Non attribuire un testo all’IA sulla base di stile, detector o template."
+        },
+        "en": {
+          "title": "Attribution of authors and materials",
+          "criterion": "Check authors, images, quotations and third-party material against independent sources or production records. Do not attribute text to AI based on style, a detector or a template."
+        },
+        "de": {
+          "title": "Zuordnung von Urhebern und Materialien",
+          "criterion": "Autoren, Bilder, Zitate und Fremdmaterial anhand unabhängiger Quellen oder Produktionsnachweise prüfen. Text nicht aufgrund von Stil, Detektor oder Vorlage KI zuschreiben."
+        },
+        "fr": {
+          "title": "Attribution des auteurs et des éléments",
+          "criterion": "Vérifier auteurs, images, citations et éléments de tiers à partir de sources indépendantes ou de documents de production. Ne pas attribuer un texte à l’IA d’après le style, un détecteur ou un modèle."
+        },
+        "es": {
+          "title": "Atribución de autores y materiales",
+          "criterion": "Comprobar autores, imágenes, citas y materiales de terceros con fuentes independientes o registros de producción. No atribuir un texto a IA por estilo, detector o plantilla."
+        }
+      }
+    },
+    {
+      "id": "C01",
+      "area": "commerce",
+      "mode": "public",
+      "refs": [
+        "ucpd",
+        "consumer-rights"
+      ],
+      "translations": {
+        "it": {
+          "title": "Prezzi, condizioni e offerte",
+          "criterion": "Verificare coerenza di prezzo, quantità, inclusioni, spese e condizioni prima dell’acquisto, senza completare transazioni non autorizzate. Accertare il regime applicabile a sconti e abbonamenti."
+        },
+        "en": {
+          "title": "Prices, terms and offers",
+          "criterion": "Check consistency of price, quantity, inclusions, fees and pre-purchase terms without completing unauthorised transactions. Establish the applicable rules for discounts and subscriptions."
+        },
+        "de": {
+          "title": "Preise, Bedingungen und Angebote",
+          "criterion": "Preis, Menge, Leistungsumfang, Kosten und vorvertragliche Bedingungen auf Konsistenz prüfen, ohne unbefugte Transaktionen abzuschließen. Anwendbare Regeln für Rabatte und Abonnements ermitteln."
+        },
+        "fr": {
+          "title": "Prix, conditions et offres",
+          "criterion": "Vérifier la cohérence du prix, de la quantité, des éléments inclus, des frais et conditions avant achat, sans transaction non autorisée. Déterminer les règles applicables aux réductions et abonnements."
+        },
+        "es": {
+          "title": "Precios, condiciones y ofertas",
+          "criterion": "Comprobar coherencia de precio, cantidad, elementos incluidos, gastos y condiciones antes de comprar, sin transacciones no autorizadas. Determinar las reglas aplicables a descuentos y suscripciones."
+        }
+      }
+    },
+    {
+      "id": "C02",
+      "area": "commerce",
+      "mode": "document",
+      "refs": [
+        "ucpd",
+        "google-review-snippet"
+      ],
+      "translations": {
+        "it": {
+          "title": "Recensioni e testimonianze",
+          "criterion": "Controllare le dichiarazioni sulla verifica delle recensioni, la provenienza delle testimonianze e la coerenza dei dati strutturati. Richiedere evidenze documentali ove possibile; un punteggio a stelle non prova autenticità."
+        },
+        "en": {
+          "title": "Reviews and testimonials",
+          "criterion": "Check review-verification claims, testimonial provenance and consistency of structured data. Request documentary evidence where possible; a star rating does not prove authenticity."
+        },
+        "de": {
+          "title": "Bewertungen und Erfahrungsberichte",
+          "criterion": "Angaben zur Bewertungsprüfung, Herkunft von Erfahrungsberichten und Konsistenz strukturierter Daten prüfen. Soweit möglich Nachweise anfordern; Sterne belegen keine Echtheit."
+        },
+        "fr": {
+          "title": "Avis et témoignages",
+          "criterion": "Contrôler les déclarations de vérification des avis, la provenance des témoignages et la cohérence des données structurées. Demander des justificatifs si possible ; une note étoilée ne prouve pas l’authenticité."
+        },
+        "es": {
+          "title": "Reseñas y testimonios",
+          "criterion": "Comprobar declaraciones de verificación, procedencia de testimonios y coherencia de datos estructurados. Solicitar pruebas documentales si es posible; las estrellas no demuestran autenticidad."
+        }
+      }
+    },
+    {
+      "id": "C03",
+      "area": "commerce",
+      "mode": "document",
+      "refs": [
+        "gpsr",
+        "ucpd"
+      ],
+      "translations": {
+        "it": {
+          "title": "Prodotti, varianti e avvertenze",
+          "criterion": "Confrontare SKU e variante con documenti del produttore; verificare identificazione, fabbricante, eventuale responsabile UE e avvertenze ove richiesti. Applicare le regole settoriali, non il GPSR indistintamente."
+        },
+        "en": {
+          "title": "Products, variants and warnings",
+          "criterion": "Match SKU and variant to manufacturer documentation; verify identification, manufacturer, EU responsible person and warnings where required. Apply sector-specific rules, not the GPSR indiscriminately."
+        },
+        "de": {
+          "title": "Produkte, Varianten und Warnhinweise",
+          "criterion": "SKU und Variante mit Herstellerunterlagen abgleichen; Identifikation, Hersteller, gegebenenfalls verantwortliche Person in der EU und Warnhinweise prüfen. Sektorregeln statt pauschal GPSR anwenden."
+        },
+        "fr": {
+          "title": "Produits, variantes et avertissements",
+          "criterion": "Comparer SKU et variante aux documents du fabricant ; vérifier identification, fabricant, responsable UE et avertissements lorsque requis. Appliquer les règles sectorielles, non le GPSR indistinctement."
+        },
+        "es": {
+          "title": "Productos, variantes y advertencias",
+          "criterion": "Contrastar SKU y variante con documentación del fabricante; verificar identificación, fabricante, responsable UE y advertencias cuando procedan. Aplicar las reglas sectoriales, no el GPSR indiscriminadamente."
+        }
+      }
+    },
+    {
+      "id": "D01",
+      "area": "privacy",
+      "mode": "public",
+      "refs": [
+        "gdpr"
+      ],
+      "translations": {
+        "it": {
+          "title": "Informativa e trattamenti",
+          "criterion": "Verificare la disponibilità e la pertinenza dell’informativa quando si trattano dati personali, inclusi titolare, finalità, basi e diritti pertinenti. La corrispondenza effettiva richiede anche evidenze interne."
+        },
+        "en": {
+          "title": "Privacy notice and processing",
+          "criterion": "Check that a relevant privacy notice is available when personal data are processed, including applicable controller, purposes, bases and rights. Actual consistency also requires internal evidence."
+        },
+        "de": {
+          "title": "Datenschutzhinweise und Verarbeitung",
+          "criterion": "Bei Verarbeitung personenbezogener Daten Verfügbarkeit und Relevanz der Hinweise prüfen, einschließlich Verantwortlicher, Zwecke, Rechtsgrundlagen und Rechte. Tatsächliche Übereinstimmung erfordert auch interne Nachweise."
+        },
+        "fr": {
+          "title": "Information et traitements",
+          "criterion": "Vérifier l’accessibilité et la pertinence de l’information lors de traitements de données personnelles, dont responsable, finalités, bases et droits applicables. La cohérence réelle exige aussi des éléments internes."
+        },
+        "es": {
+          "title": "Información y tratamientos",
+          "criterion": "Comprobar disponibilidad y pertinencia de la información al tratar datos personales, incluidos responsable, finalidades, bases y derechos aplicables. La coherencia efectiva requiere también pruebas internas."
+        }
+      }
+    },
+    {
+      "id": "D02",
+      "area": "privacy",
+      "mode": "public",
+      "refs": [
+        "ep-privacy",
+        "edpb-eprivacy",
+        "gdpr"
+      ],
+      "translations": {
+        "it": {
+          "title": "Tracciamento e scelte dell’utente",
+          "criterion": "Osservare in una sessione pulita le richieste e memorie locali prima e dopo le scelte disponibili. Documentare comportamento e condizioni; distinguere tecnologie esenti dal consenso da quelle che lo richiedono."
+        },
+        "en": {
+          "title": "Tracking and user choices",
+          "criterion": "Observe requests and local storage in a fresh session before and after available choices. Record behaviour and conditions; distinguish consent-exempt technologies from those requiring consent."
+        },
+        "de": {
+          "title": "Tracking und Nutzerentscheidungen",
+          "criterion": "Anfragen und lokalen Speicher in einer frischen Sitzung vor und nach verfügbaren Entscheidungen beobachten. Verhalten und Bedingungen dokumentieren; einwilligungsfreie von einwilligungspflichtigen Technologien trennen."
+        },
+        "fr": {
+          "title": "Suivi et choix de l’utilisateur",
+          "criterion": "Observer requêtes et stockage local dans une session neuve avant et après les choix disponibles. Consigner comportement et conditions ; distinguer les technologies exemptées de consentement de celles qui l’exigent."
+        },
+        "es": {
+          "title": "Seguimiento y opciones del usuario",
+          "criterion": "Observar solicitudes y almacenamiento local en una sesión limpia antes y después de las opciones disponibles. Registrar comportamiento y condiciones; distinguir tecnologías exentas de consentimiento de las que lo requieren."
+        }
+      }
+    },
+    {
+      "id": "D03",
+      "area": "privacy",
+      "mode": "document",
+      "refs": [
+        "gdpr"
+      ],
+      "translations": {
+        "it": {
+          "title": "Minimizzazione e fornitori IA",
+          "criterion": "Con documentazione autorizzata, verificare quali dati sono raccolti o inviati ai fornitori IA, necessità, conservazione, ruoli e garanzie applicabili. Non inserire dati reali o segreti per testare un chatbot."
+        },
+        "en": {
+          "title": "Minimisation and AI vendors",
+          "criterion": "Using authorised documents, check which data are collected or sent to AI vendors, necessity, retention, roles and applicable safeguards. Do not enter real personal data or secrets to test a chatbot."
+        },
+        "de": {
+          "title": "Datenminimierung und KI-Anbieter",
+          "criterion": "Mit autorisierten Unterlagen prüfen, welche Daten erhoben oder an KI-Anbieter gesendet werden, Erforderlichkeit, Speicherung, Rollen und Schutzmaßnahmen. Keine echten personenbezogenen Daten oder Geheimnisse in einen Chatbot-Test eingeben."
+        },
+        "fr": {
+          "title": "Minimisation et fournisseurs d’IA",
+          "criterion": "À partir de documents autorisés, vérifier les données collectées ou transmises aux fournisseurs d’IA, nécessité, conservation, rôles et garanties applicables. Ne pas saisir de données personnelles réelles ou de secrets pour tester un chatbot."
+        },
+        "es": {
+          "title": "Minimización y proveedores de IA",
+          "criterion": "Con documentos autorizados, comprobar qué datos se recogen o envían a proveedores de IA, necesidad, conservación, funciones y garantías aplicables. No introducir datos personales reales ni secretos para probar un chatbot."
+        }
+      }
+    },
+    {
+      "id": "S01",
+      "area": "security",
+      "mode": "public",
+      "refs": [
+        "owasp-asvs5",
+        "gdpr"
+      ],
+      "translations": {
+        "it": {
+          "title": "Trasporto e sicurezza osservabile",
+          "criterion": "Verificare HTTPS, avvisi del browser e protezioni dichiarate sui percorsi campionati, senza scansioni invasive. La presenza di TLS o header non dimostra sicurezza complessiva; riportare soltanto ciò che è osservabile."
+        },
+        "en": {
+          "title": "Transport and observable security",
+          "criterion": "Check HTTPS, browser warnings and stated protections on sampled paths without intrusive scanning. TLS or headers do not establish overall security; report only what is observable."
+        },
+        "de": {
+          "title": "Transport und beobachtbare Sicherheit",
+          "criterion": "HTTPS, Browserwarnungen und angegebene Schutzmaßnahmen auf Stichprobenpfaden ohne invasive Scans prüfen. TLS oder Header belegen keine Gesamtsicherheit; nur Beobachtbares berichten."
+        },
+        "fr": {
+          "title": "Transport et sécurité observable",
+          "criterion": "Vérifier HTTPS, alertes du navigateur et protections annoncées sur les parcours échantillonnés, sans scan intrusif. TLS ou des en-têtes ne prouvent pas la sécurité globale ; ne rapporter que l’observable."
+        },
+        "es": {
+          "title": "Transporte y seguridad observable",
+          "criterion": "Comprobar HTTPS, alertas del navegador y protecciones declaradas en rutas muestreadas, sin escaneos invasivos. TLS o cabeceras no prueban seguridad global; informar solo de lo observable."
+        }
+      }
+    },
+    {
+      "id": "S02",
+      "area": "security",
+      "mode": "authorized",
+      "refs": [
+        "owasp-asvs5",
+        "owasp-authz",
+        "owasp-payment"
+      ],
+      "translations": {
+        "it": {
+          "title": "Autorizzazioni e operazioni sensibili",
+          "criterion": "In ambiente e perimetro esplicitamente autorizzati, verificare con account e dati di prova che ruoli, accesso a oggetti e operazioni economiche rispettino le regole previste. Senza autorizzazione o evidenze, lasciare non verificato."
+        },
+        "en": {
+          "title": "Authorisation and sensitive operations",
+          "criterion": "In an explicitly authorised environment and scope, use test accounts and data to verify that roles, object access and financial operations follow intended rules. Without permission or evidence, leave unverified."
+        },
+        "de": {
+          "title": "Berechtigungen und sensible Vorgänge",
+          "criterion": "In ausdrücklich genehmigter Umgebung und im genehmigten Umfang mit Testkonten und Testdaten prüfen, ob Rollen, Objektzugriff und finanzielle Vorgänge den vorgesehenen Regeln folgen. Ohne Erlaubnis oder Nachweise ungeprüft lassen."
+        },
+        "fr": {
+          "title": "Autorisations et opérations sensibles",
+          "criterion": "Dans un environnement et un périmètre expressément autorisés, vérifier avec comptes et données de test que rôles, accès aux objets et opérations financières suivent les règles prévues. Sans autorisation ou preuve, laisser non vérifié."
+        },
+        "es": {
+          "title": "Autorización y operaciones sensibles",
+          "criterion": "En entorno y alcance expresamente autorizados, verificar con cuentas y datos de prueba que roles, acceso a objetos y operaciones económicas respeten las reglas previstas. Sin permiso o pruebas, dejar sin verificar."
+        }
+      }
+    },
+    {
+      "id": "S03",
+      "area": "security",
+      "mode": "document",
+      "refs": [
+        "nist-ssdf",
+        "owasp-asvs5",
+        "owasp-secrets"
+      ],
+      "translations": {
+        "it": {
+          "title": "Codice, dipendenze e rilascio",
+          "criterion": "Con accesso autorizzato al progetto o rapporti tecnici attendibili, verificare revisioni, inventario dipendenze, gestione segreti, test, backup e ripristino. Senza sorgenti o documentazione non certificare il backend."
+        },
+        "en": {
+          "title": "Code, dependencies and releases",
+          "criterion": "With authorised project access or reliable technical reports, verify reviews, dependency inventory, secret management, tests, backups and restoration. Without source or documentation, do not certify the backend."
+        },
+        "de": {
+          "title": "Code, Abhängigkeiten und Releases",
+          "criterion": "Mit autorisiertem Projektzugang oder verlässlichen Prüfberichten Reviews, Abhängigkeitsinventar, Geheimnisverwaltung, Tests, Backups und Wiederherstellung prüfen. Ohne Quellcode oder Unterlagen Backend nicht zertifizieren."
+        },
+        "fr": {
+          "title": "Code, dépendances et déploiement",
+          "criterion": "Avec accès autorisé au projet ou rapports techniques fiables, vérifier revues, inventaire des dépendances, gestion des secrets, tests, sauvegardes et restauration. Sans code source ou documentation, ne pas certifier le backend."
+        },
+        "es": {
+          "title": "Código, dependencias y despliegue",
+          "criterion": "Con acceso autorizado al proyecto o informes técnicos fiables, verificar revisiones, inventario de dependencias, gestión de secretos, pruebas, copias y restauración. Sin código fuente o documentación, no certificar el backend."
+        }
+      }
+    },
+    {
+      "id": "A01",
+      "area": "accessibility",
+      "mode": "public",
+      "refs": [
+        "wcag22",
+        "wai-easy-checks"
+      ],
+      "translations": {
+        "it": {
+          "title": "Tastiera e focus",
+          "criterion": "Percorrere menu, moduli e interazioni campionate con la tastiera; verificare ordine, visibilità del focus, possibilità di uscire dai componenti e assenza di blocchi. Annotare pagina e percorso."
+        },
+        "en": {
+          "title": "Keyboard and focus",
+          "criterion": "Navigate sampled menus, forms and interactions using the keyboard; check order, visible focus, ability to leave components and absence of traps. Record page and path."
+        },
+        "de": {
+          "title": "Tastatur und Fokus",
+          "criterion": "Menüs, Formulare und Interaktionen der Stichprobe per Tastatur bedienen; Reihenfolge, sichtbaren Fokus, Verlassen von Komponenten und fehlende Tastaturfallen prüfen. Seite und Pfad notieren."
+        },
+        "fr": {
+          "title": "Clavier et focus",
+          "criterion": "Parcourir menus, formulaires et interactions échantillonnés au clavier ; vérifier ordre, focus visible, possibilité de quitter les composants et absence de pièges. Noter page et parcours."
+        },
+        "es": {
+          "title": "Teclado y foco",
+          "criterion": "Recorrer menús, formularios e interacciones muestreados con teclado; verificar orden, foco visible, salida de componentes y ausencia de trampas. Anotar página y recorrido."
+        }
+      }
+    },
+    {
+      "id": "A02",
+      "area": "accessibility",
+      "mode": "public",
+      "refs": [
+        "wcag22",
+        "wai-easy-checks"
+      ],
+      "translations": {
+        "it": {
+          "title": "Semantica e alternative",
+          "criterion": "Verificare titoli, struttura, etichette dei campi, alternative testuali delle immagini informative e messaggi di errore pertinenti. L’esistenza dell’attributo alt non dimostra che sia adeguato."
+        },
+        "en": {
+          "title": "Semantics and alternatives",
+          "criterion": "Check titles, structure, field labels, text alternatives for informative images and relevant error messages. An alt attribute being present does not prove its suitability."
+        },
+        "de": {
+          "title": "Semantik und Alternativen",
+          "criterion": "Titel, Struktur, Feldbeschriftungen, Textalternativen informativer Bilder und relevante Fehlermeldungen prüfen. Ein vorhandenes alt-Attribut belegt keine Eignung."
+        },
+        "fr": {
+          "title": "Sémantique et alternatives",
+          "criterion": "Vérifier titres, structure, libellés de champs, alternatives textuelles des images informatives et messages d’erreur pertinents. La présence d’un attribut alt ne prouve pas sa pertinence."
+        },
+        "es": {
+          "title": "Semántica y alternativas",
+          "criterion": "Comprobar títulos, estructura, etiquetas de campos, alternativas textuales de imágenes informativas y mensajes de error pertinentes. La existencia de alt no demuestra su adecuación."
+        }
+      }
+    },
+    {
+      "id": "A03",
+      "area": "accessibility",
+      "mode": "public",
+      "refs": [
+        "wcag22",
+        "wai-easy-checks",
+        "eaa"
+      ],
+      "translations": {
+        "it": {
+          "title": "Contrasto, zoom e adattamento",
+          "criterion": "Misurare contrasto e controllare ridimensionamento del testo e reflow sui percorsi campionati. Registrare viewport e condizioni; questi controlli parziali non certificano la conformità WCAG o legale."
+        },
+        "en": {
+          "title": "Contrast, zoom and reflow",
+          "criterion": "Measure contrast and check text resizing and reflow on sampled paths. Record viewport and conditions; these partial checks do not certify WCAG or legal compliance."
+        },
+        "de": {
+          "title": "Kontrast, Zoom und Umbruch",
+          "criterion": "Kontrast messen, Textvergrößerung und Umbruch auf Stichprobenpfaden prüfen. Viewport und Bedingungen dokumentieren; Teilprüfungen zertifizieren weder WCAG- noch Rechtskonformität."
+        },
+        "fr": {
+          "title": "Contraste, zoom et redistribution",
+          "criterion": "Mesurer le contraste et vérifier agrandissement du texte et redistribution sur les parcours échantillonnés. Consigner fenêtre et conditions ; ces contrôles partiels ne certifient pas la conformité WCAG ou légale."
+        },
+        "es": {
+          "title": "Contraste, zoom y redistribución",
+          "criterion": "Medir contraste y comprobar ampliación del texto y redistribución en rutas muestreadas. Registrar ventana y condiciones; estos controles parciales no certifican conformidad WCAG ni legal."
+        }
+      }
+    },
+    {
+      "id": "O01",
+      "area": "operations",
+      "mode": "public",
+      "refs": [
+        "google-canonical",
+        "google-hreflang"
+      ],
+      "translations": {
+        "it": {
+          "title": "Navigazione e indicizzazione",
+          "criterion": "Verificare collegamenti, codici di risposta, direttive robots, canonical e hreflang se pertinenti. Distinguere segnali tecnici dall’indicizzazione effettiva; robots.txt non è un controllo di accesso."
+        },
+        "en": {
+          "title": "Navigation and indexing",
+          "criterion": "Check links, response codes, robots directives, canonicals and hreflang where relevant. Distinguish technical signals from actual indexing; robots.txt is not an access control."
+        },
+        "de": {
+          "title": "Navigation und Indexierung",
+          "criterion": "Links, Statuscodes, Robots-Direktiven, Canonicals und gegebenenfalls hreflang prüfen. Technische Signale von tatsächlicher Indexierung unterscheiden; robots.txt ist keine Zugriffskontrolle."
+        },
+        "fr": {
+          "title": "Navigation et indexation",
+          "criterion": "Vérifier liens, codes de réponse, directives robots, canonical et hreflang si pertinents. Distinguer signaux techniques et indexation réelle ; robots.txt n’est pas un contrôle d’accès."
+        },
+        "es": {
+          "title": "Navegación e indexación",
+          "criterion": "Comprobar enlaces, códigos de respuesta, directivas robots, canonical y hreflang si procede. Distinguir señales técnicas de indexación real; robots.txt no es un control de acceso."
+        }
+      }
+    },
+    {
+      "id": "O02",
+      "area": "operations",
+      "mode": "public",
+      "refs": [
+        "google-ai",
+        "google-spam",
+        "google-sd"
+      ],
+      "translations": {
+        "it": {
+          "title": "Utilità editoriale e dati strutturati",
+          "criterion": "Controllare utilità, duplicazioni, promesse e corrispondenza dei dati strutturati al contenuto visibile. L’uso dell’IA non è di per sé spam; non dichiarare penalizzazioni Google senza evidenze pertinenti."
+        },
+        "en": {
+          "title": "Editorial usefulness and structured data",
+          "criterion": "Check usefulness, duplication, claims and structured-data consistency with visible content. AI use is not in itself spam; do not claim Google penalties without relevant evidence."
+        },
+        "de": {
+          "title": "Redaktioneller Nutzen und strukturierte Daten",
+          "criterion": "Nutzen, Duplikate, Versprechen und Übereinstimmung strukturierter Daten mit sichtbaren Inhalten prüfen. KI-Nutzung allein ist kein Spam; keine Google-Abstrafung ohne einschlägige Nachweise behaupten."
+        },
+        "fr": {
+          "title": "Utilité éditoriale et données structurées",
+          "criterion": "Vérifier utilité, doublons, promesses et cohérence des données structurées avec le contenu visible. L’usage d’IA n’est pas en soi du spam ; ne pas affirmer une sanction Google sans preuve pertinente."
+        },
+        "es": {
+          "title": "Utilidad editorial y datos estructurados",
+          "criterion": "Comprobar utilidad, duplicaciones, promesas y coherencia de datos estructurados con contenido visible. El uso de IA no constituye spam por sí mismo; no afirmar penalizaciones de Google sin pruebas pertinentes."
+        }
+      }
+    },
+    {
+      "id": "O03",
+      "area": "operations",
+      "mode": "document",
+      "refs": [
+        "nist-ssdf",
+        "nist-evidence",
+        "google-helpful"
+      ],
+      "translations": {
+        "it": {
+          "title": "Processo di approvazione e manutenzione",
+          "criterion": "Verificare, con documentazione disponibile, versionamento, revisione, responsabilità di pubblicazione, gestione degli incidenti e correzioni. Un sito funzionante o una dichiarazione del fornitore non dimostrano l’intero processo."
+        },
+        "en": {
+          "title": "Approval and maintenance process",
+          "criterion": "Using available documentation, verify versioning, review, publishing responsibility, incident handling and corrections. A working site or vendor statement does not demonstrate the entire process."
+        },
+        "de": {
+          "title": "Freigabe- und Wartungsprozess",
+          "criterion": "Mit verfügbaren Unterlagen Versionierung, Prüfung, Publikationsverantwortung, Vorfallbehandlung und Korrekturen prüfen. Eine funktionierende Website oder Anbietererklärung belegt nicht den gesamten Prozess."
+        },
+        "fr": {
+          "title": "Processus d’approbation et maintenance",
+          "criterion": "À partir des documents disponibles, vérifier versionnement, revue, responsabilité de publication, gestion des incidents et corrections. Un site fonctionnel ou une déclaration du fournisseur ne prouvent pas tout le processus."
+        },
+        "es": {
+          "title": "Proceso de aprobación y mantenimiento",
+          "criterion": "Con documentación disponible, verificar versionado, revisión, responsabilidad de publicación, gestión de incidentes y correcciones. Un sitio funcional o una declaración del proveedor no demuestran todo el proceso."
+        }
+      }
+    }
+  ]
+}

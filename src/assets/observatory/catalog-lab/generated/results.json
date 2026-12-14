@@ -1,0 +1,181 @@
+{
+  "report_id": "IAWEB-LAB-003",
+  "fixture_kind": "synthetic structured catalogue, no actual products",
+  "master_size": 4,
+  "rows": [
+    {
+      "id": "P01",
+      "sku": "TEST-A-250",
+      "scenario": "exact_variant",
+      "presence_only_pass": true,
+      "status": "match",
+      "fields": "",
+      "expected": "match"
+    },
+    {
+      "id": "P02",
+      "sku": "TEST-B-2",
+      "scenario": "exact_multipack",
+      "presence_only_pass": true,
+      "status": "match",
+      "fields": "",
+      "expected": "match"
+    },
+    {
+      "id": "P03",
+      "sku": "TEST-A-500",
+      "scenario": "wrong_variant",
+      "presence_only_pass": true,
+      "status": "conflict",
+      "fields": "mass_g;warning_code",
+      "expected": "conflict"
+    },
+    {
+      "id": "P04",
+      "sku": "TEST-A-250",
+      "scenario": "wrong_unit_scale",
+      "presence_only_pass": true,
+      "status": "conflict",
+      "fields": "mass_g",
+      "expected": "conflict"
+    },
+    {
+      "id": "P05",
+      "sku": "TEST-B-2",
+      "scenario": "wrong_pack_count",
+      "presence_only_pass": true,
+      "status": "conflict",
+      "fields": "pack_count",
+      "expected": "conflict"
+    },
+    {
+      "id": "P06",
+      "sku": "TEST-A-250",
+      "scenario": "invented_accessory",
+      "presence_only_pass": true,
+      "status": "conflict",
+      "fields": "accessory_included",
+      "expected": "conflict"
+    },
+    {
+      "id": "P07",
+      "sku": "TEST-A-500",
+      "scenario": "wrong_warning_code",
+      "presence_only_pass": true,
+      "status": "conflict",
+      "fields": "warning_code",
+      "expected": "conflict"
+    },
+    {
+      "id": "P08",
+      "sku": "TEST-B-2",
+      "scenario": "missing_warning",
+      "presence_only_pass": false,
+      "status": "incomplete",
+      "fields": "warning_code",
+      "expected": "incomplete"
+    },
+    {
+      "id": "P09",
+      "sku": "TEST-A-250",
+      "scenario": "wrong_manufacturer",
+      "presence_only_pass": true,
+      "status": "conflict",
+      "fields": "manufacturer_ref",
+      "expected": "conflict"
+    },
+    {
+      "id": "P10",
+      "sku": "TEST-UNKNOWN",
+      "scenario": "unmatched_sku",
+      "presence_only_pass": true,
+      "status": "unmatched_sku",
+      "fields": "sku",
+      "expected": "unmatched_sku"
+    },
+    {
+      "id": "P11",
+      "sku": "TEST-C-1",
+      "scenario": "source_missing",
+      "presence_only_pass": true,
+      "status": "source_unknown",
+      "fields": "warning_code",
+      "expected": "source_unknown"
+    },
+    {
+      "id": "P12",
+      "sku": "TEST-A-250",
+      "scenario": "wrong_data_type",
+      "presence_only_pass": true,
+      "status": "conflict",
+      "fields": "pack_count",
+      "expected": "conflict"
+    }
+  ],
+  "counts": {
+    "match": 2,
+    "conflict": 7,
+    "incomplete": 1,
+    "unmatched_sku": 1,
+    "source_unknown": 1
+  },
+  "presence_only_accepts": 11,
+  "presence_only_accepts_nonmatches": 9,
+  "sampling": [
+    {
+      "population": 1000,
+      "defective": 10,
+      "sample": 20,
+      "detect_probability": 0.18368205277375493
+    },
+    {
+      "population": 1000,
+      "defective": 10,
+      "sample": 50,
+      "detect_probability": 0.4026887070933456
+    },
+    {
+      "population": 1000,
+      "defective": 10,
+      "sample": 100,
+      "detect_probability": 0.653072285207994
+    },
+    {
+      "population": 1000,
+      "defective": 10,
+      "sample": 200,
+      "detect_probability": 0.893835586770041
+    },
+    {
+      "population": 1000,
+      "defective": 50,
+      "sample": 20,
+      "detect_probability": 0.6451291445422709
+    },
+    {
+      "population": 1000,
+      "defective": 50,
+      "sample": 50,
+      "detect_probability": 0.9280230081151569
+    },
+    {
+      "population": 1000,
+      "defective": 50,
+      "sample": 100,
+      "detect_probability": 0.9955242090221139
+    },
+    {
+      "population": 1000,
+      "defective": 50,
+      "sample": 200,
+      "detect_probability": 0.9999896165392044
+    }
+  ],
+  "exhaustive_check": {
+    "population": 10,
+    "defective": 2,
+    "sample": 3,
+    "subsets": 120,
+    "subsets_with_defect": 64
+  }
+}

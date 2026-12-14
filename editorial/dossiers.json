@@ -1,0 +1,282 @@
+[
+  {
+    "id": "employment",
+    "labels": {
+      "it": "Lavoro, istruzione e valutazioni automatizzate",
+      "en": "Employment, education and automated assessment",
+      "de": "Arbeit, Bildung und automatisierte Bewertung",
+      "fr": "Emploi, éducation et évaluation automatisée",
+      "es": "Empleo, educación y evaluación automatizada"
+    },
+    "sources": "AI Act, GDPR, autorità del lavoro, UNESCO",
+    "topics": [
+      "ai-cv-screening",
+      "ai-worker-monitoring",
+      "ai-interview-assessment",
+      "ai-job-allocation",
+      "ai-workplace-complaints",
+      "ai-recruitment-data",
+      "ai-training-admission",
+      "ai-grading",
+      "ai-exam-proctoring",
+      "ai-student-detectors",
+      "ai-tutoring-minors",
+      "ai-training-material",
+      "ai-accessible-learning",
+      "ai-credential-verification",
+      "ai-training-procurement"
+    ]
+  },
+  {
+    "id": "professional",
+    "labels": {
+      "it": "Sanità e servizi professionali",
+      "en": "Health and professional services",
+      "de": "Gesundheit und freiberufliche Dienste",
+      "fr": "Santé et services professionnels",
+      "es": "Sanidad y servicios profesionales"
+    },
+    "sources": "MDR, GDPR, AI Act, WHO, norme professionali",
+    "topics": [
+      "ai-symptom-triage",
+      "ai-medical-software-purpose",
+      "ai-medical-record-summaries",
+      "ai-medical-references",
+      "ai-legal-research",
+      "ai-legal-documents",
+      "ai-legal-service-claims",
+      "ai-accounting",
+      "ai-tax-guidance",
+      "ai-technical-reports",
+      "ai-engineering-dimensions",
+      "ai-architecture-specs",
+      "ai-professional-confidentiality",
+      "ai-professional-insurance",
+      "ai-professional-handover"
+    ]
+  },
+  {
+    "id": "finance",
+    "labels": {
+      "it": "Finanza, assicurazioni e decisioni economiche",
+      "en": "Finance, insurance and economic decisions",
+      "de": "Finanzen, Versicherungen und wirtschaftliche Entscheidungen",
+      "fr": "Finance, assurance et décisions économiques",
+      "es": "Finanzas, seguros y decisiones económicas"
+    },
+    "sources": "AI Act, GDPR, DORA, MiFID II, IDD, CCD2, autorità finanziarie",
+    "topics": [
+      "ai-creditworthiness",
+      "ai-insurance-needs",
+      "ai-insurance-pricing",
+      "ai-dora-vendors",
+      "ai-loan-disclosures",
+      "ai-mifid-suitability",
+      "ai-financial-backtests",
+      "ai-financial-disclosures",
+      "ai-financial-news-sources",
+      "ai-aml-assistance",
+      "ai-fraud-scoring",
+      "ai-financial-complaints",
+      "ai-finance-model-risk",
+      "ai-automated-trading-controls",
+      "ai-financial-personalization"
+    ]
+  },
+  {
+    "id": "public",
+    "labels": {
+      "it": "PA, giustizia, appalti e servizi essenziali",
+      "en": "Government, justice, procurement and essential services",
+      "de": "Verwaltung, Justiz, Vergabe und wesentliche Dienste",
+      "fr": "Administration, justice, marchés publics et services essentiels",
+      "es": "Administración, justicia, contratación y servicios esenciales"
+    },
+    "sources": "AI Act, GDPR, appalti UE, direttiva accessibilità web, fonti nazionali",
+    "topics": [
+      "ai-public-procurement",
+      "ai-public-benefits",
+      "ai-judicial-assistance",
+      "ai-public-fria",
+      "ai-public-records",
+      "ai-public-chatbot",
+      "ai-public-transparency",
+      "ai-public-translation",
+      "ai-public-accessibility",
+      "ai-public-open-data",
+      "ai-public-civil-protection",
+      "ai-public-migration",
+      "ai-public-critical-infra",
+      "ai-public-record-requests",
+      "ai-public-vendor-exit"
+    ]
+  },
+  {
+    "id": "agents",
+    "labels": {
+      "it": "Agenti IA e automazione operativa",
+      "en": "AI agents and operational automation",
+      "de": "KI-Agenten und Prozessautomatisierung",
+      "fr": "Agents IA et automatisation opérationnelle",
+      "es": "Agentes de IA y automatización operativa"
+    },
+    "sources": "OWASP, NIST, GDPR, AI Act",
+    "topics": [
+      "agent-permissions",
+      "agent-approval-gates",
+      "agent-tool-allowlists",
+      "agent-untrusted-output",
+      "agent-transaction-idempotency",
+      "agent-budget-limits",
+      "agent-email-send",
+      "agent-calendar-actions",
+      "agent-database-writes",
+      "agent-multi-tenant",
+      "agent-human-override",
+      "agent-traceability",
+      "agent-browser-isolation",
+      "agent-memory-poisoning",
+      "agent-delegation"
+    ]
+  },
+  {
+    "id": "engineering",
+    "labels": {
+      "it": "Ingegneria, governance tecnica e sicurezza avanzata",
+      "en": "Engineering, technical governance and advanced security",
+      "de": "Engineering, technische Governance und erweiterte Sicherheit",
+      "fr": "Ingénierie, gouvernance technique et sécurité avancée",
+      "es": "Ingeniería, gobernanza técnica y seguridad avanzada"
+    },
+    "sources": "OWASP, NIST, ENISA, CRA, W3C",
+    "topics": [
+      "ai-sbom",
+      "ai-build-reproducibility",
+      "ai-ci-gates",
+      "ai-code-review-metrics",
+      "ai-test-oracles",
+      "ai-migration-tests",
+      "ai-data-race",
+      "ai-csp",
+      "ai-file-uploads",
+      "ai-api-contracts",
+      "ai-model-version-pin",
+      "ai-llm-data-isolation",
+      "ai-output-sanitization",
+      "ai-decommissioning",
+      "ai-vulnerability-disclosure"
+    ]
+  },
+  {
+    "id": "sectors",
+    "labels": {
+      "it": "E-commerce e settori specializzati",
+      "en": "E-commerce and specialised sectors",
+      "de": "E-Commerce und spezialisierte Branchen",
+      "fr": "Commerce électronique et secteurs spécialisés",
+      "es": "Comercio electrónico y sectores especializados"
+    },
+    "sources": "EUR-Lex, Safety Gate, ECHA, autorità di settore",
+    "topics": [
+      "ai-marketplace-seller-data",
+      "ai-product-origin",
+      "ai-textile-fibre-labels",
+      "ai-energy-labels",
+      "ai-construction-products",
+      "ai-water-resistance-claims",
+      "ai-product-bundles",
+      "ai-subscription-offers",
+      "ai-personalized-pricing",
+      "ai-dark-pattern-checkout",
+      "ai-travel-listings",
+      "ai-real-estate-listings",
+      "ai-food-supplement-dosage",
+      "ai-pet-nutrition-tables",
+      "ai-product-data-lineage"
+    ]
+  },
+  {
+    "id": "investigation",
+    "labels": {
+      "it": "Indagini digitali e tracciabilità",
+      "en": "Digital investigations and traceability",
+      "de": "Digitale Untersuchungen und Rückverfolgbarkeit",
+      "fr": "Enquêtes numériques et traçabilité",
+      "es": "Investigaciones digitales y trazabilidad"
+    },
+    "sources": "IETF, ICANN, NIST, C2PA, standard archivistici",
+    "topics": [
+      "web-http-redirects",
+      "web-cdn-attribution",
+      "web-certificate-history",
+      "web-domain-history",
+      "web-archive-dates",
+      "web-capture-warc",
+      "web-rendered-capture",
+      "web-media-hashes",
+      "web-ocr-verification",
+      "web-video-keyframes",
+      "web-evidence-timezones",
+      "web-entity-disambiguation",
+      "web-language-forensics",
+      "web-source-independence",
+      "web-evidence-redaction"
+    ]
+  },
+  {
+    "id": "media",
+    "labels": {
+      "it": "Media, piattaforme e diritti digitali",
+      "en": "Media, platforms and digital rights",
+      "de": "Medien, Plattformen und digitale Rechte",
+      "fr": "Médias, plateformes et droits numériques",
+      "es": "Medios, plataformas y derechos digitales"
+    },
+    "sources": "DSA, AVMSD, GDPR, copyright UE, fonti delle piattaforme",
+    "topics": [
+      "ai-ad-library",
+      "ai-sponsored-articles",
+      "ai-platform-ranking",
+      "ai-platform-reasons",
+      "ai-newsroom-workflow",
+      "ai-news-headlines",
+      "ai-news-translation",
+      "ai-synthetic-dubbing",
+      "ai-image-editorial-commercial",
+      "ai-tts-accessibility",
+      "ai-text-data-mining",
+      "ai-website-bot-access",
+      "ai-retrieval-citations",
+      "ai-content-distribution",
+      "ai-recommendation-ads-minors"
+    ]
+  },
+  {
+    "id": "audit",
+    "labels": {
+      "it": "Standard, audit, misurazione e ricerca",
+      "en": "Standards, audit, measurement and research",
+      "de": "Standards, Audit, Messung und Forschung",
+      "fr": "Normes, audit, mesure et recherche",
+      "es": "Normas, auditoría, medición e investigación"
+    },
+    "sources": "NIST AI RMF, ISO, Commissione europea, ricerca scientifica",
+    "topics": [
+      "ai-inventory-schema",
+      "ai-risk-acceptance",
+      "ai-eval-datasets",
+      "ai-eval-baselines",
+      "ai-eval-uncertainty",
+      "ai-eval-thresholds",
+      "ai-eval-drift",
+      "ai-eval-multilingual",
+      "ai-audit-sampling",
+      "ai-incident-taxonomy",
+      "ai-incident-reports",
+      "ai-standard-claims",
+      "ai-research-conflicts",
+      "ai-research-reproducibility",
+      "ai-observatory-statistics"
+    ]
+  }
+]

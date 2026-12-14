@@ -1,0 +1,13 @@
+id,scenario,doi,doi_in_snapshot,status,fields,expected
+C01,exact_record,10.6028/NIST.AI.600-1,True,match,,match
+C02,doi_url_and_case,https://doi.org/10.6028/nist.sp.800-218,True,match,,match
+C03,title_case_and_spaces,10.6028/NIST.SP.800-218A,True,match,,match
+C04,wrong_title,10.6028/NIST.AI.600-1,True,conflict,title,conflict
+C05,wrong_first_author,10.6028/NIST.SP.800-218,True,conflict,first_author,conflict
+C06,wrong_year,10.6028/NIST.SP.800-218A,True,conflict,year,conflict
+C07,wrong_doi_known,10.6028/NIST.SP.800-218A,True,conflict,title;first_author,conflict
+C08,missing_year,10.6028/NIST.SP.800-218,True,incomplete,year,incomplete
+C09,missing_author,10.6028/NIST.SP.800-218A,True,incomplete,first_author,incomplete
+C10,missing_doi,,False,incomplete,doi,incomplete
+C11,unindexed_identifier,LAB-ONLY-UNINDEXED-001,False,not_in_snapshot,doi,not_in_snapshot
+C12,multiple_conflicts,10.6028/NIST.SP.800-218A,True,conflict,title;year,conflict

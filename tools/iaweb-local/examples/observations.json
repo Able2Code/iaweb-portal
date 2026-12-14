@@ -1,0 +1,132 @@
+{
+  "collector": "IAWEB-LOCAL-001",
+  "version": "0.16.0",
+  "collected_utc": "2026-12-14T11:59:17+00:00",
+  "mode": "offline",
+  "requested_url": "https://demo.example/",
+  "page": {
+    "encoding": "utf-8",
+    "replacement_characters": 0,
+    "title": "IAWeb fixture — sito interamente fittizio",
+    "html_lang": "",
+    "heading_counts": {
+      "h1": 1,
+      "h2": 1,
+      "h3": 0,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "meta": {
+      "generator": [
+        "Fixture Static 1.0"
+      ],
+      "robots": [
+        "noindex"
+      ]
+    },
+    "canonical": [
+      "https://demo.example/"
+    ],
+    "hreflang": [
+      {
+        "language": "en",
+        "url": "https://demo.example/en/"
+      }
+    ],
+    "candidate_identity_privacy_links": [
+      "https://demo.example/contatti",
+      "https://demo.example/privacy"
+    ],
+    "image_count": 3,
+    "images_without_alt": 1,
+    "images_empty_alt": 1,
+    "image_candidates": [
+      {
+        "url": "https://demo.example/assets/figure.jpg",
+        "alt_state": "missing",
+        "has_srcset": false
+      },
+      {
+        "url": "https://demo.example/assets/decorative.png",
+        "alt_state": "empty",
+        "has_srcset": false
+      },
+      {
+        "url": "https://demo.example/assets/diagram.png",
+        "alt_state": "present",
+        "has_srcset": false
+      }
+    ],
+    "doi_candidates": [
+      "10.6028/nist.ai.100-1"
+    ],
+    "doi_links_outside_pattern": 1,
+    "jsonld": {
+      "blocks": [
+        {
+          "block": 1,
+          "status": "json_parsed",
+          "traversal_capped": false
+        },
+        {
+          "block": 2,
+          "status": "invalid_or_unsupported_json"
+        }
+      ],
+      "types": [
+        "Organization",
+        "PostalAddress"
+      ],
+      "fields_present": [
+        "address",
+        "legalName",
+        "vatID"
+      ]
+    },
+    "review_flags": [
+      "html_lang_missing_or_empty",
+      "img_without_alt_attribute_review",
+      "jsonld_parse_or_shape_review",
+      "doi_link_pattern_review"
+    ]
+  },
+  "requests": [],
+  "rdap": [],
+  "citation_lookups": [],
+  "local_images": [
+    {
+      "id": "local-image-1",
+      "bytes": 16489,
+      "sha256": "52742006bf069f410bc29b838ed77a31f7bcf4d0be172be9690431ab2ed833cb",
+      "format": "JPEG",
+      "metadata_markers": [
+        "EXIF APP1"
+      ],
+      "c2pa_validation": "not_performed",
+      "notes": "Container markers only, not parsed EXIF or cryptographic validation."
+    },
+    {
+      "id": "local-image-2",
+      "bytes": 16357,
+      "sha256": "44615bb188d3ec2580fd9bd2456b5659e7e2f68c7412ab41056b7e1672a739e8",
+      "format": "JPEG",
+      "metadata_markers": [],
+      "c2pa_validation": "not_performed",
+      "notes": "Container markers only, not parsed EXIF or cryptographic validation."
+    }
+  ],
+  "errors": [],
+  "page_capture": {
+    "url": "https://demo.example/",
+    "sha256": "fa7ed07a44640c25ff741a7f9f09150481c83187f37d884a4e599f9aa8e816f9",
+    "bytes": 988,
+    "http_status": null
+  },
+  "limits": [
+    "No browser rendering, account login, form submission, crawling, active security tests or AI detection.",
+    "Public IP, RDAP allocation and server headers do not establish hosting provider, origin server or website operator.",
+    "Links, DOI syntax and JSON-LD parse are candidates, not fact checking. Crossref absence does not establish fabrication.",
+    "Image markers are not C2PA validation; no automatic legal or safety conclusion."
+  ]
+}

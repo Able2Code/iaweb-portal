@@ -1,0 +1,123 @@
+{
+  "report_id": "IAWEB-LAB-002",
+  "fixture_kind": "controlled mutations of manually transcribed public metadata",
+  "registry_size": 3,
+  "rows": [
+    {
+      "id": "C01",
+      "scenario": "exact_record",
+      "doi": "10.6028/NIST.AI.600-1",
+      "doi_in_snapshot": true,
+      "status": "match",
+      "fields": "",
+      "expected": "match"
+    },
+    {
+      "id": "C02",
+      "scenario": "doi_url_and_case",
+      "doi": "https://doi.org/10.6028/nist.sp.800-218",
+      "doi_in_snapshot": true,
+      "status": "match",
+      "fields": "",
+      "expected": "match"
+    },
+    {
+      "id": "C03",
+      "scenario": "title_case_and_spaces",
+      "doi": "10.6028/NIST.SP.800-218A",
+      "doi_in_snapshot": true,
+      "status": "match",
+      "fields": "",
+      "expected": "match"
+    },
+    {
+      "id": "C04",
+      "scenario": "wrong_title",
+      "doi": "10.6028/NIST.AI.600-1",
+      "doi_in_snapshot": true,
+      "status": "conflict",
+      "fields": "title",
+      "expected": "conflict"
+    },
+    {
+      "id": "C05",
+      "scenario": "wrong_first_author",
+      "doi": "10.6028/NIST.SP.800-218",
+      "doi_in_snapshot": true,
+      "status": "conflict",
+      "fields": "first_author",
+      "expected": "conflict"
+    },
+    {
+      "id": "C06",
+      "scenario": "wrong_year",
+      "doi": "10.6028/NIST.SP.800-218A",
+      "doi_in_snapshot": true,
+      "status": "conflict",
+      "fields": "year",
+      "expected": "conflict"
+    },
+    {
+      "id": "C07",
+      "scenario": "wrong_doi_known",
+      "doi": "10.6028/NIST.SP.800-218A",
+      "doi_in_snapshot": true,
+      "status": "conflict",
+      "fields": "title;first_author",
+      "expected": "conflict"
+    },
+    {
+      "id": "C08",
+      "scenario": "missing_year",
+      "doi": "10.6028/NIST.SP.800-218",
+      "doi_in_snapshot": true,
+      "status": "incomplete",
+      "fields": "year",
+      "expected": "incomplete"
+    },
+    {
+      "id": "C09",
+      "scenario": "missing_author",
+      "doi": "10.6028/NIST.SP.800-218A",
+      "doi_in_snapshot": true,
+      "status": "incomplete",
+      "fields": "first_author",
+      "expected": "incomplete"
+    },
+    {
+      "id": "C10",
+      "scenario": "missing_doi",
+      "doi": "",
+      "doi_in_snapshot": false,
+      "status": "incomplete",
+      "fields": "doi",
+      "expected": "incomplete"
+    },
+    {
+      "id": "C11",
+      "scenario": "unindexed_identifier",
+      "doi": "LAB-ONLY-UNINDEXED-001",
+      "doi_in_snapshot": false,
+      "status": "not_in_snapshot",
+      "fields": "doi",
+      "expected": "not_in_snapshot"
+    },
+    {
+      "id": "C12",
+      "scenario": "multiple_conflicts",
+      "doi": "10.6028/NIST.SP.800-218A",
+      "doi_in_snapshot": true,
+      "status": "conflict",
+      "fields": "title;year",
+      "expected": "conflict"
+    }
+  ],
+  "counts": {
+    "match": 3,
+    "conflict": 5,
+    "incomplete": 3,
+    "not_in_snapshot": 1
+  },
+  "doi_only_accepts": 10,
+  "doi_only_accepts_nonmatches": 7
+}

@@ -1,0 +1,23 @@
+{
+  "name": "iaweb-portal",
+  "private": true,
+  "version": "0.17.0",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "eleventy",
+    "dev": "eleventy --serve",
+    "build:public": "eleventy",
+    "preview:offline": "node scripts/preview.cjs",
+    "test": "node scripts/test.cjs",
+    "build:offline": "node scripts/preview.cjs",
+    "editorial:inventory": "node scripts/editorial-inventory.cjs",
+    "audit:assets": "node scripts/audit-assets.cjs",
+    "test:collector": "python3 -m unittest discover -s tools/iaweb-local -p test_iaweb.py"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2"
+  }
+}

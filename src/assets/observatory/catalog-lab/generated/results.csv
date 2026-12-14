@@ -1,0 +1,13 @@
+id,sku,scenario,presence_only_pass,status,fields,expected
+P01,TEST-A-250,exact_variant,True,match,,match
+P02,TEST-B-2,exact_multipack,True,match,,match
+P03,TEST-A-500,wrong_variant,True,conflict,mass_g;warning_code,conflict
+P04,TEST-A-250,wrong_unit_scale,True,conflict,mass_g,conflict
+P05,TEST-B-2,wrong_pack_count,True,conflict,pack_count,conflict
+P06,TEST-A-250,invented_accessory,True,conflict,accessory_included,conflict
+P07,TEST-A-500,wrong_warning_code,True,conflict,warning_code,conflict
+P08,TEST-B-2,missing_warning,False,incomplete,warning_code,incomplete
+P09,TEST-A-250,wrong_manufacturer,True,conflict,manufacturer_ref,conflict
+P10,TEST-UNKNOWN,unmatched_sku,True,unmatched_sku,sku,unmatched_sku
+P11,TEST-C-1,source_missing,True,source_unknown,warning_code,source_unknown
+P12,TEST-A-250,wrong_data_type,True,conflict,pack_count,conflict

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "P01",
+    "scenario": "exact_variant",
+    "sku": "TEST-A-250",
+    "expected": "match",
+    "published": {
+      "mass_g": 250,
+      "pack_count": 1,
+      "accessory_included": false,
+      "warning_code": "W-A",
+      "manufacturer_ref": "M-1"
+    }
+  },
+  {
+    "id": "P02",
+    "scenario": "exact_multipack",
+    "sku": "TEST-B-2",
+    "expected": "match",
+    "published": {
+      "mass_g": 400,
+      "pack_count": 2,
+      "accessory_included": true,
+      "warning_code": "W-C",
+      "manufacturer_ref": "M-2"
+    }
+  },
+  {
+    "id": "P03",
+    "scenario": "wrong_variant",
+    "sku": "TEST-A-500",
+    "expected": "conflict",
+    "published": {
+      "mass_g": 250,
+      "pack_count": 1,
+      "accessory_included": false,
+      "warning_code": "W-A",
+      "manufacturer_ref": "M-1"
+    }
+  },
+  {
+    "id": "P04",
+    "scenario": "wrong_unit_scale",
+    "sku": "TEST-A-250",
+    "expected": "conflict",
+    "published": {
+      "mass_g": 250000,
+      "pack_count": 1,
+      "accessory_included": false,
+      "warning_code": "W-A",
+      "manufacturer_ref": "M-1"
+    }
+  },
+  {
+    "id": "P05",
+    "scenario": "wrong_pack_count",
+    "sku": "TEST-B-2",
+    "expected": "conflict",
+    "published": {
+      "mass_g": 400,
+      "pack_count": 1,
+      "accessory_included": true,
+      "warning_code": "W-C",
+      "manufacturer_ref": "M-2"
+    }
+  },
+  {
+    "id": "P06",
+    "scenario": "invented_accessory",
+    "sku": "TEST-A-250",
+    "expected": "conflict",
+    "published": {
+      "mass_g": 250,
+      "pack_count": 1,
+      "accessory_included": true,
+      "warning_code": "W-A",
+      "manufacturer_ref": "M-1"
+    }
+  },
+  {
+    "id": "P07",
+    "scenario": "wrong_warning_code",
+    "sku": "TEST-A-500",
+    "expected": "conflict",
+    "published": {
+      "mass_g": 500,
+      "pack_count": 1,
+      "accessory_included": false,
+      "warning_code": "W-A",
+      "manufacturer_ref": "M-1"
+    }
+  },
+  {
+    "id": "P08",
+    "scenario": "missing_warning",
+    "sku": "TEST-B-2",
+    "expected": "incomplete",
+    "published": {
+      "mass_g": 400,
+      "pack_count": 2,
+      "accessory_included": true,
+      "warning_code": null,
+      "manufacturer_ref": "M-2"
+    }
+  },
+  {
+    "id": "P09",
+    "scenario": "wrong_manufacturer",
+    "sku": "TEST-A-250",
+    "expected": "conflict",
+    "published": {
+      "mass_g": 250,
+      "pack_count": 1,
+      "accessory_included": false,
+      "warning_code": "W-A",
+      "manufacturer_ref": "M-9"
+    }
+  },
+  {
+    "id": "P10",
+    "scenario": "unmatched_sku",
+    "sku": "TEST-UNKNOWN",
+    "expected": "unmatched_sku",
+    "published": {
+      "mass_g": 250,
+      "pack_count": 1,
+      "accessory_included": false,
+      "warning_code": "W-A",
+      "manufacturer_ref": "M-1"
+    }
+  },
+  {
+    "id": "P11",
+    "scenario": "source_missing",
+    "sku": "TEST-C-1",
+    "expected": "source_unknown",
+    "published": {
+      "mass_g": 100,
+      "pack_count": 1,
+      "accessory_included": false,
+      "warning_code": "W-X",
+      "manufacturer_ref": "M-3"
+    }
+  },
+  {
+    "id": "P12",
+    "scenario": "wrong_data_type",
+    "sku": "TEST-A-250",
+    "expected": "conflict",
+    "published": {
+      "mass_g": 250,
+      "pack_count": true,
+      "accessory_included": false,
+      "warning_code": "W-A",
+      "manufacturer_ref": "M-1"
+    }
+  }
+]

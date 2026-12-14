@@ -1,0 +1,34 @@
+[
+  {
+    "sku": "TEST-A-250",
+    "mass_g": 250,
+    "pack_count": 1,
+    "accessory_included": false,
+    "warning_code": "W-A",
+    "manufacturer_ref": "M-1"
+  },
+  {
+    "sku": "TEST-A-500",
+    "mass_g": 500,
+    "pack_count": 1,
+    "accessory_included": false,
+    "warning_code": "W-B",
+    "manufacturer_ref": "M-1"
+  },
+  {
+    "sku": "TEST-B-2",
+    "mass_g": 400,
+    "pack_count": 2,
+    "accessory_included": true,
+    "warning_code": "W-C",
+    "manufacturer_ref": "M-2"
+  },
+  {
+    "sku": "TEST-C-1",
+    "mass_g": 100,
+    "pack_count": 1,
+    "accessory_included": false,
+    "warning_code": null,
+    "manufacturer_ref": "M-3"
+  }
+]

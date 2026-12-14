@@ -1,0 +1,275 @@
+{
+  "protocol": "IAWEB-AUDIT-001",
+  "version": "1.0",
+  "language": "it",
+  "scope": {
+    "site": "https://demo.example/",
+    "date": "2026-12-14",
+    "scope": "Raccolta documentale preliminare, non audit concluso. Nessun controllo è automaticamente dichiarato conforme o violato. Offline HTML snapshot / fixture. observations.json SHA-256: 60344e2ac9b57eb6175b7dbcb83b6e18f910a4a45ee1a828acf0bb78c1a97e0e",
+    "access": "public",
+    "authorization": ""
+  },
+  "checks": [
+    {
+      "id": "I01",
+      "selected_status": "unknown",
+      "effective_status": "unknown",
+      "priority": "unassigned",
+      "evidence": "Osservazioni disponibili in observations.json; verificare manualmente criterio, applicabilità e campione. [candidate_identity_privacy_links / jsonld.fields_present]",
+      "pending": false
+    },
+    {
+      "id": "I02",
+      "selected_status": "unknown",
+      "effective_status": "unknown",
+      "priority": "unassigned",
+      "evidence": "Osservazioni disponibili in observations.json; verificare manualmente criterio, applicabilità e campione. [candidate_identity_privacy_links]",
+      "pending": false
+    },
+    {
+      "id": "I03",
+      "selected_status": "unknown",
+      "effective_status": "unknown",
+      "priority": "unassigned",
+      "evidence": "",
+      "pending": false
+    },
+    {
+      "id": "F01",
+      "selected_status": "unknown",
+      "effective_status": "unknown",
+      "priority": "unassigned",
+      "evidence": "Osservazioni disponibili in observations.json; verificare manualmente criterio, applicabilità e campione. [doi_candidates / citation_lookups]",
+      "pending": false
+    },
+    {
+      "id": "F02",
+      "selected_status": "unknown",
+      "effective_status": "unknown",
+      "priority": "unassigned",
+      "evidence": "",
+      "pending": false
+    },
+    {
+      "id": "F03",
+      "selected_status": "unknown",
+      "effective_status": "unknown",
+      "priority": "unassigned",
+      "evidence": "",
+      "pending": false
+    },
+    {
+      "id": "P01",
+      "selected_status": "unknown",
+      "effective_status": "unknown",
+      "priority": "unassigned",
+      "evidence": "",
+      "pending": false
+    },
+    {
+      "id": "P02",
+      "selected_status": "unknown",
+      "effective_status": "unknown",
+      "priority": "unassigned",
+      "evidence": "Osservazioni disponibili in observations.json; verificare manualmente criterio, applicabilità e campione. [local_images / metadata_markers (documentary access still required)]",
+      "pending": false
+    },
+    {
+      "id": "P03",
+      "selected_status": "unknown",
+      "effective_status": "unknown",
+      "priority": "unassigned",
+      "evidence": "",
+      "pending": false
+    },
+    {
+      "id": "C01",
+      "selected_status": "unknown",
+      "effective_status": "unknown",
+      "priority": "unassigned",
+      "evidence": "",
+      "pending": false
+    },
+    {
+      "id": "C02",
+      "selected_status": "unknown",
+      "effective_status": "unknown",
+      "priority": "unassigned",
+      "evidence": "",
+      "pending": false
+    },
+    {
+      "id": "C03",
+      "selected_status": "unknown",
+      "effective_status": "unknown",
+      "priority": "unassigned",
+      "evidence": "",
+      "pending": false
+    },
+    {
+      "id": "D01",
+      "selected_status": "unknown",
+      "effective_status": "unknown",
+      "priority": "unassigned",
+      "evidence": "Osservazioni disponibili in observations.json; verificare manualmente criterio, applicabilità e campione. [candidate_identity_privacy_links]",
+      "pending": false
+    },
+    {
+      "id": "D02",
+      "selected_status": "unknown",
+      "effective_status": "unknown",
+      "priority": "unassigned",
+      "evidence": "",
+      "pending": false
+    },
+    {
+      "id": "D03",
+      "selected_status": "unknown",
+      "effective_status": "unknown",
+      "priority": "unassigned",
+      "evidence": "",
+      "pending": false
+    },
+    {
+      "id": "S01",
+      "selected_status": "unknown",
+      "effective_status": "unknown",
+      "priority": "unassigned",
+      "evidence": "",
+      "pending": false
+    },
+    {
+      "id": "S02",
+      "selected_status": "unknown",
+      "effective_status": "unknown",
+      "priority": "unassigned",
+      "evidence": "",
+      "pending": false
+    },
+    {
+      "id": "S03",
+      "selected_status": "unknown",
+      "effective_status": "unknown",
+      "priority": "unassigned",
+      "evidence": "",
+      "pending": false
+    },
+    {
+      "id": "A01",
+      "selected_status": "unknown",
+      "effective_status": "unknown",
+      "priority": "unassigned",
+      "evidence": "",
+      "pending": false
+    },
+    {
+      "id": "A02",
+      "selected_status": "unknown",
+      "effective_status": "unknown",
+      "priority": "unassigned",
+      "evidence": "Osservazioni disponibili in observations.json; verificare manualmente criterio, applicabilità e campione. [html_lang / heading_counts / images_without_alt / review_flags]",
+      "pending": false
+    },
+    {
+      "id": "A03",
+      "selected_status": "unknown",
+      "effective_status": "unknown",
+      "priority": "unassigned",
+      "evidence": "",
+      "pending": false
+    },
+    {
+      "id": "O01",
+      "selected_status": "unknown",
+      "effective_status": "unknown",
+      "priority": "unassigned",
+      "evidence": "Osservazioni disponibili in observations.json; verificare manualmente criterio, applicabilità e campione. [meta / canonical / hreflang]",
+      "pending": false
+    },
+    {
+      "id": "O02",
+      "selected_status": "unknown",
+      "effective_status": "unknown",
+      "priority": "unassigned",
+      "evidence": "Osservazioni disponibili in observations.json; verificare manualmente criterio, applicabilità e campione. [jsonld / review_flags]",
+      "pending": false
+    },
+    {
+      "id": "O03",
+      "selected_status": "unknown",
+      "effective_status": "unknown",
+      "priority": "unassigned",
+      "evidence": "",
+      "pending": false
+    }
+  ],
+  "summary": {
+    "counts": {
+      "unknown": 24,
+      "pass": 0,
+      "fail": 0,
+      "na": 0
+    },
+    "priorities": {
+      "unassigned": 0,
+      "urgent": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "pending": 0,
+    "applicable": 24,
+    "checked": 0,
+    "coverage": 0,
+    "areas": {
+      "identity": {
+        "unknown": 3,
+        "pass": 0,
+        "fail": 0,
+        "na": 0
+      },
+      "facts": {
+        "unknown": 3,
+        "pass": 0,
+        "fail": 0,
+        "na": 0
+      },
+      "provenance": {
+        "unknown": 3,
+        "pass": 0,
+        "fail": 0,
+        "na": 0
+      },
+      "commerce": {
+        "unknown": 3,
+        "pass": 0,
+        "fail": 0,
+        "na": 0
+      },
+      "privacy": {
+        "unknown": 3,
+        "pass": 0,
+        "fail": 0,
+        "na": 0
+      },
+      "security": {
+        "unknown": 3,
+        "pass": 0,
+        "fail": 0,
+        "na": 0
+      },
+      "accessibility": {
+        "unknown": 3,
+        "pass": 0,
+        "fail": 0,
+        "na": 0
+      },
+      "operations": {
+        "unknown": 3,
+        "pass": 0,
+        "fail": 0,
+        "na": 0
+      }
+    }
+  }
+}

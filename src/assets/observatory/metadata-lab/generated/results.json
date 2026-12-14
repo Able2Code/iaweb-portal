@@ -1,0 +1,65 @@
+{
+  "report_id": "IAWEB-LAB-001",
+  "python": "3.13.5",
+  "pillow": "12.3.0",
+  "jpeg": "6.2",
+  "sample": "one deterministic RGB pattern, four JPEG encodings",
+  "rows": [
+    {
+      "id": "A",
+      "filename": "baseline.jpg",
+      "quality": 90,
+      "width": 128,
+      "height": 96,
+      "bytes": 16489,
+      "exif_present": true,
+      "software": "IAWeb Fixture A",
+      "sha256": "52742006bf069f410bc29b838ed77a31f7bcf4d0be172be9690431ab2ed833cb",
+      "decoded_rgb_sha256": "b212ad482b8e0fa1392cd92381d4f426b4cd8ba89c47af44bcd7930de0f1cbbe",
+      "same_bytes_as_A": true,
+      "same_decoded_rgb_as_A": true
+    },
+    {
+      "id": "B",
+      "filename": "no-exif.jpg",
+      "quality": 90,
+      "width": 128,
+      "height": 96,
+      "bytes": 16357,
+      "exif_present": false,
+      "software": "",
+      "sha256": "44615bb188d3ec2580fd9bd2456b5659e7e2f68c7412ab41056b7e1672a739e8",
+      "decoded_rgb_sha256": "b212ad482b8e0fa1392cd92381d4f426b4cd8ba89c47af44bcd7930de0f1cbbe",
+      "same_bytes_as_A": false,
+      "same_decoded_rgb_as_A": true
+    },
+    {
+      "id": "C",
+      "filename": "alternate-label.jpg",
+      "quality": 90,
+      "width": 128,
+      "height": 96,
+      "bytes": 16489,
+      "exif_present": true,
+      "software": "IAWeb Fixture C",
+      "sha256": "fe3a6f3fb7ebd3e7424a266eb5827573dcade519edbc389fdbc72b79683a3a79",
+      "decoded_rgb_sha256": "b212ad482b8e0fa1392cd92381d4f426b4cd8ba89c47af44bcd7930de0f1cbbe",
+      "same_bytes_as_A": false,
+      "same_decoded_rgb_as_A": true
+    },
+    {
+      "id": "D",
+      "filename": "quality-55.jpg",
+      "quality": 55,
+      "width": 128,
+      "height": 96,
+      "bytes": 7202,
+      "exif_present": true,
+      "software": "IAWeb Fixture D",
+      "sha256": "55e73b9331e6d3e2904567f2967d3c8d68593aac43310ccc580fff921c9094f7",
+      "decoded_rgb_sha256": "11d578a070692706c4634e9e93ebc9a1e5d9a7bd27d8623438ea1dc75e9e0c83",
+      "same_bytes_as_A": false,
+      "same_decoded_rgb_as_A": false
+    }
+  ]
+}

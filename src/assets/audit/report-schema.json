@@ -1,0 +1,891 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IAWEB-AUDIT-001 v1.0 report",
+  "description": "Structural schema. The application recomputes effective outcomes and summary; the schema alone cannot establish evidence, permission or applicability.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "protocol",
+    "version",
+    "language",
+    "scope",
+    "checks",
+    "summary"
+  ],
+  "properties": {
+    "protocol": {
+      "const": "IAWEB-AUDIT-001"
+    },
+    "version": {
+      "const": "1.0"
+    },
+    "language": {
+      "enum": [
+        "it",
+        "en",
+        "de",
+        "fr",
+        "es"
+      ]
+    },
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "site",
+        "date",
+        "scope",
+        "access",
+        "authorization"
+      ],
+      "properties": {
+        "site": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "date": {
+          "type": "string",
+          "format": "date"
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 5000
+        },
+        "access": {
+          "enum": [
+            "public",
+            "document",
+            "authorized"
+          ]
+        },
+        "authorization": {
+          "type": "string",
+          "maxLength": 500
+        }
+      }
+    },
+    "checks": {
+      "type": "array",
+      "minItems": 24,
+      "maxItems": 24,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "selected_status",
+          "effective_status",
+          "priority",
+          "evidence",
+          "pending"
+        ],
+        "properties": {
+          "id": {
+            "enum": [
+              "I01",
+              "I02",
+              "I03",
+              "F01",
+              "F02",
+              "F03",
+              "P01",
+              "P02",
+              "P03",
+              "C01",
+              "C02",
+              "C03",
+              "D01",
+              "D02",
+              "D03",
+              "S01",
+              "S02",
+              "S03",
+              "A01",
+              "A02",
+              "A03",
+              "O01",
+              "O02",
+              "O03"
+            ]
+          },
+          "selected_status": {
+            "enum": [
+              "unknown",
+              "pass",
+              "fail",
+              "na"
+            ]
+          },
+          "effective_status": {
+            "enum": [
+              "unknown",
+              "pass",
+              "fail",
+              "na"
+            ]
+          },
+          "priority": {
+            "enum": [
+              "unassigned",
+              "urgent",
+              "high",
+              "medium",
+              "low"
+            ]
+          },
+          "evidence": {
+            "type": "string",
+            "maxLength": 4000
+          },
+          "pending": {
+            "type": "boolean"
+          }
+        }
+      },
+      "allOf": [
+        {
+          "contains": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "const": "I01"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "const": "I02"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "const": "I03"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "const": "F01"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "const": "F02"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "const": "F03"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "const": "P01"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "const": "P02"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "const": "P03"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "const": "C01"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "const": "C02"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "const": "C03"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "const": "D01"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "const": "D02"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "const": "D03"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "const": "S01"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "const": "S02"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "const": "S03"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "const": "A01"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "const": "A02"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "const": "A03"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "const": "O01"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "const": "O02"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "const": "O03"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        }
+      ]
+    },
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "counts",
+        "priorities",
+        "pending",
+        "applicable",
+        "checked",
+        "coverage",
+        "areas"
+      ],
+      "properties": {
+        "counts": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "unknown",
+            "pass",
+            "fail",
+            "na"
+          ],
+          "properties": {
+            "unknown": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 24
+            },
+            "pass": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 24
+            },
+            "fail": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 24
+            },
+            "na": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 24
+            }
+          }
+        },
+        "priorities": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "unassigned",
+            "urgent",
+            "high",
+            "medium",
+            "low"
+          ],
+          "properties": {
+            "unassigned": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 24
+            },
+            "urgent": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 24
+            },
+            "high": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 24
+            },
+            "medium": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 24
+            },
+            "low": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 24
+            }
+          }
+        },
+        "pending": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 24
+        },
+        "applicable": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 24
+        },
+        "checked": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 24
+        },
+        "coverage": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "areas": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "identity",
+            "facts",
+            "provenance",
+            "commerce",
+            "privacy",
+            "security",
+            "accessibility",
+            "operations"
+          ],
+          "properties": {
+            "identity": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "unknown",
+                "pass",
+                "fail",
+                "na"
+              ],
+              "properties": {
+                "unknown": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                },
+                "pass": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                },
+                "fail": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                },
+                "na": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                }
+              }
+            },
+            "facts": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "unknown",
+                "pass",
+                "fail",
+                "na"
+              ],
+              "properties": {
+                "unknown": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                },
+                "pass": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                },
+                "fail": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                },
+                "na": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                }
+              }
+            },
+            "provenance": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "unknown",
+                "pass",
+                "fail",
+                "na"
+              ],
+              "properties": {
+                "unknown": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                },
+                "pass": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                },
+                "fail": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                },
+                "na": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                }
+              }
+            },
+            "commerce": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "unknown",
+                "pass",
+                "fail",
+                "na"
+              ],
+              "properties": {
+                "unknown": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                },
+                "pass": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                },
+                "fail": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                },
+                "na": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                }
+              }
+            },
+            "privacy": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "unknown",
+                "pass",
+                "fail",
+                "na"
+              ],
+              "properties": {
+                "unknown": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                },
+                "pass": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                },
+                "fail": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                },
+                "na": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                }
+              }
+            },
+            "security": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "unknown",
+                "pass",
+                "fail",
+                "na"
+              ],
+              "properties": {
+                "unknown": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                },
+                "pass": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                },
+                "fail": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                },
+                "na": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                }
+              }
+            },
+            "accessibility": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "unknown",
+                "pass",
+                "fail",
+                "na"
+              ],
+              "properties": {
+                "unknown": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                },
+                "pass": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                },
+                "fail": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                },
+                "na": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                }
+              }
+            },
+            "operations": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "unknown",
+                "pass",
+                "fail",
+                "na"
+              ],
+              "properties": {
+                "unknown": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                },
+                "pass": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                },
+                "fail": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                },
+                "na": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

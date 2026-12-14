@@ -1,0 +1,110 @@
+[
+  {
+    "id": "C01",
+    "scenario": "exact_record",
+    "expected": "match",
+    "doi": "10.6028/NIST.AI.600-1",
+    "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
+    "first_author": "Chloe Autio",
+    "year": 2024
+  },
+  {
+    "id": "C02",
+    "scenario": "doi_url_and_case",
+    "expected": "match",
+    "doi": "https://doi.org/10.6028/nist.sp.800-218",
+    "title": "Secure Software Development Framework (SSDF) Version 1.1: Recommendations for Mitigating the Risk of Software Vulnerabilities",
+    "first_author": "Murugiah Souppaya",
+    "year": 2022
+  },
+  {
+    "id": "C03",
+    "scenario": "title_case_and_spaces",
+    "expected": "match",
+    "doi": "10.6028/NIST.SP.800-218A",
+    "title": "  SECURE  SOFTWARE  DEVELOPMENT  PRACTICES  FOR  GENERATIVE  AI  AND  DUAL-USE  FOUNDATION  MODELS:  AN  SSDF  COMMUNITY  PROFILE  ",
+    "first_author": "Harold Booth",
+    "year": 2024
+  },
+  {
+    "id": "C04",
+    "scenario": "wrong_title",
+    "expected": "conflict",
+    "doi": "10.6028/NIST.AI.600-1",
+    "title": "Secure Software Development Framework (SSDF) Version 1.1: Recommendations for Mitigating the Risk of Software Vulnerabilities",
+    "first_author": "Chloe Autio",
+    "year": 2024
+  },
+  {
+    "id": "C05",
+    "scenario": "wrong_first_author",
+    "expected": "conflict",
+    "doi": "10.6028/NIST.SP.800-218",
+    "title": "Secure Software Development Framework (SSDF) Version 1.1: Recommendations for Mitigating the Risk of Software Vulnerabilities",
+    "first_author": "Harold Booth",
+    "year": 2022
+  },
+  {
+    "id": "C06",
+    "scenario": "wrong_year",
+    "expected": "conflict",
+    "doi": "10.6028/NIST.SP.800-218A",
+    "title": "Secure Software Development Practices for Generative AI and Dual-Use Foundation Models: An SSDF Community Profile",
+    "first_author": "Harold Booth",
+    "year": 2023
+  },
+  {
+    "id": "C07",
+    "scenario": "wrong_doi_known",
+    "expected": "conflict",
+    "doi": "10.6028/NIST.SP.800-218A",
+    "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
+    "first_author": "Chloe Autio",
+    "year": 2024
+  },
+  {
+    "id": "C08",
+    "scenario": "missing_year",
+    "expected": "incomplete",
+    "doi": "10.6028/NIST.SP.800-218",
+    "title": "Secure Software Development Framework (SSDF) Version 1.1: Recommendations for Mitigating the Risk of Software Vulnerabilities",
+    "first_author": "Murugiah Souppaya",
+    "year": null
+  },
+  {
+    "id": "C09",
+    "scenario": "missing_author",
+    "expected": "incomplete",
+    "doi": "10.6028/NIST.SP.800-218A",
+    "title": "Secure Software Development Practices for Generative AI and Dual-Use Foundation Models: An SSDF Community Profile",
+    "first_author": "",
+    "year": 2024
+  },
+  {
+    "id": "C10",
+    "scenario": "missing_doi",
+    "expected": "incomplete",
+    "doi": "",
+    "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
+    "first_author": "Chloe Autio",
+    "year": 2024
+  },
+  {
+    "id": "C11",
+    "scenario": "unindexed_identifier",
+    "expected": "not_in_snapshot",
+    "doi": "LAB-ONLY-UNINDEXED-001",
+    "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
+    "first_author": "Chloe Autio",
+    "year": 2024
+  },
+  {
+    "id": "C12",
+    "scenario": "multiple_conflicts",
+    "expected": "conflict",
+    "doi": "10.6028/NIST.SP.800-218A",
+    "title": "Secure Software Development Framework (SSDF) Version 1.1: Recommendations for Mitigating the Risk of Software Vulnerabilities",
+    "first_author": "Harold Booth",
+    "year": 2022
+  }
+]
