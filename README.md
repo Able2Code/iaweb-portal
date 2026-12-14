@@ -1,4 +1,4 @@
-# IAWeb.eu — portale 11ty v0.19
+# IAWeb.eu — portale 11ty v0.20
 
 Osservatorio indipendente sulla trasparenza digitale. Portale informativo in italiano, inglese, tedesco, francese e spagnolo. Identità visiva originale ispirata al linguaggio grafico dei portali istituzionali.
 
@@ -27,6 +27,10 @@ Il sito non pubblica nome né recapiti del gestore e non ha una pagina Contatti.
 - `editorial/articles.txt`: fonte redazionale, una riga per lingua. Sintassi: `@id|categoria|idFonte,idFonte|slug` seguito da `lingua|titolo|introduzione|normativa|pratica|esempio|checklist~checklist`. Evitare `|` all'interno dei testi.
 - `lib/sources.cjs`: registro dei riferimenti, con link EUR-Lex nella lingua selezionata dove disponibile. Le fonti nazionali e tecniche possono rimanere nella lingua originale. Ricerca e stesura assistite dall'IA; non tutti i link esterni e i dettagli di ciascuna traduzione sono stati verificati individualmente. La data è di aggiornamento editoriale e non certifica una revisione giuridica.
 - Nessun avviso globale di anteprima. Intestazione e footer riportano l'avviso di identità (progetto indipendente e senza scopo di lucro, unico dominio, nessuna associazione con altri domini «iaweb»), definito in `lib/identity.cjs`. È mantenuta la breve attribuzione dell'uso dell'IA nelle guide e la distinzione tra informazione e consulenza giuridica. La revisione con IA non è una revisione umana indipendente. Non dichiarare patrocini, certificazioni o responsabilità editoriali umane non effettive.
+
+## Novità v0.20 – Nuovo logo
+
+- Logo «IAWeb» con lente digitale, fornito dal titolare del progetto e ridisegnato in vettoriale: `logo.svg` (testata), `logo-white.svg` (piè di pagina) e `favicon.svg` (solo icona) in `src/assets/`.
 
 ## Novità v0.19 – Nuovo stile
 
