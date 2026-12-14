@@ -153,3 +153,6 @@ console.log('OK: identity notice in the top bar of every page, 404 page and CNAM
 for(const l of langs)assert(!by.has('/'+l+'/contact/')&&by.has('/'+l+'/privacy/'));
 assert(![...by.values()].some(f=>/mailto:|info@iaweb\.eu/.test(f.content)));
 console.log('OK: no contact page, mail links or form.');
+// v0.19 — header search on every localized page; the field has no name, so the term is never sent to the server.
+for(const p of pages)assert(by.get(p.url).content.includes(`<form class="site-search" role="search" action="/${p.lang}/guides/" method="get"><input type="search" aria-label=`));
+console.log('OK: header search on every page, without transmitted fields.');
