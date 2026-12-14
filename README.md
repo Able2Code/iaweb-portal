@@ -1,4 +1,4 @@
-# IAWeb.eu — portale 11ty v0.17
+# IAWeb.eu — portale 11ty v0.18
 
 Osservatorio indipendente sulla trasparenza digitale. Portale informativo in italiano, inglese, tedesco, francese e spagnolo. Identità visiva originale ispirata al linguaggio grafico dei portali istituzionali.
 
@@ -17,7 +17,7 @@ Il sito viene generato in `_site/`. La build è pubblica per impostazione predef
 
 Il pacchetto contiene già `_site/` generato con il renderer condiviso, senza dipendenze esterne. `npm run build:offline` lo rigenera. Per consultarlo in locale: `python3 -m http.server 8080 --directory _site`, poi http://localhost:8080/it/. I percorsi sono assoluti rispetto alla radice del dominio. Effettuare il deploy di `_site/` alla radice di iaweb.eu.
 
-Prima del deploy configurare in `site.config.json` il gestore effettivo, l'indirizzo email reale e i testi privacy nelle cinque lingue. Contatti e privacy rimangono esclusi dalla sitemap e noindex se non configurati; la build non viene bloccata. Verificare gli obblighi informativi societari e professionali applicabili, i log del provider e l'effettivo trattamento dei dati. Il recapito diventa un link mailto; non è presente un form server-side.
+Il sito non pubblica nome né recapiti del gestore e non ha una pagina Contatti. Il testo della pagina Privacy è in `lib/privacy.cjs`: aggiornarlo se si aggiungono moduli, statistiche, recapiti o altri trattamenti.
 
 ## Stato editoriale al 14 dicembre 2026
 
@@ -27,6 +27,10 @@ Prima del deploy configurare in `site.config.json` il gestore effettivo, l'indir
 - `editorial/articles.txt`: fonte redazionale, una riga per lingua. Sintassi: `@id|categoria|idFonte,idFonte|slug` seguito da `lingua|titolo|introduzione|normativa|pratica|esempio|checklist~checklist`. Evitare `|` all'interno dei testi.
 - `lib/sources.cjs`: registro dei riferimenti, con link EUR-Lex nella lingua selezionata dove disponibile. Le fonti nazionali e tecniche possono rimanere nella lingua originale. Ricerca e stesura assistite dall'IA; non tutti i link esterni e i dettagli di ciascuna traduzione sono stati verificati individualmente. La data è di aggiornamento editoriale e non certifica una revisione giuridica.
 - Nessun avviso globale di anteprima. Intestazione e footer riportano l'avviso di identità (progetto indipendente e senza scopo di lucro, unico dominio, nessuna associazione con altri domini «iaweb»), definito in `lib/identity.cjs`. È mantenuta la breve attribuzione dell'uso dell'IA nelle guide e la distinzione tra informazione e consulenza giuridica. La revisione con IA non è una revisione umana indipendente. Non dichiarare patrocini, certificazioni o responsabilità editoriali umane non effettive.
+
+## Novità v0.18 – Rimozione dei contatti
+
+- Rimossa la pagina Contatti nelle cinque lingue; riscritta la pagina Privacy. La precisazione che IAWeb non è un’autorità di vigilanza è ora nel metodo editoriale.
 
 ## Novità v0.17 – Avviso di identità, grafica e GitHub Pages
 

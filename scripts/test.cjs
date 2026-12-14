@@ -148,3 +148,8 @@ for(const p of pages){const html=by.get(p.url).content,top=html.slice(html.index
 assert(by.get('/').content.includes(identity.en.domains));assert(by.has('/404.html'));
 assert.equal(by.get('/CNAME').content.trim(),new URL(config.origin).hostname);
 console.log('OK: identity notice in the top bar of every page, 404 page and CNAME.');
+
+// v0.18 — no contact page or contact details.
+for(const l of langs)assert(!by.has('/'+l+'/contact/')&&by.has('/'+l+'/privacy/'));
+assert(![...by.values()].some(f=>/mailto:|info@iaweb\.eu/.test(f.content)));
+console.log('OK: no contact page, mail links or form.');
